@@ -1,0 +1,1949 @@
+[2026-09-29 17:39:27.546] [13532] [info] 
+[2026-09-29 17:39:27.546] [13532] [info] 
+[2026-09-29 17:39:27.546] [13532] [info] 
+[2026-09-29 17:39:27.546] [13532] [info] ======================================================================================
+[2026-09-29 17:39:27.546] [13532] [info] version: 1.0.6.0
+[2026-09-29 17:39:27.546] [13532] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.503\CommonDLL\RzEngineMon.exe --ppid 6732
+[2026-09-29 17:39:27.546] [13532] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.503\CommonDLL\RzEngineMon.exe
+[2026-09-29 17:39:27.546] [13532] [info] cmdline 1: --ppid
+[2026-09-29 17:39:27.546] [13532] [info] cmdline 2: 6732
+[2026-09-29 17:39:27.546] [13532] [info] target process name RazerAppEngine.exe
+[2026-09-29 17:39:27.546] [13532] [info] main process id: 6732
+[2026-09-29 17:39:27.546] [13532] [info] process monitor =>
+[2026-09-29 17:41:06.741] [13532] [info] CrashMonitor process exit code: 4294930435 
+[2026-09-29 17:41:06.741] [13532] [info] process monitor =><=
+[2026-09-29 17:41:06.741] [13532] [info] exit monitor type: 1
+[2026-09-29 17:41:06.744] [13532] [error] ListFiles cannot C:\Users\lu\AppData\Local\Razer\RazerAppEngine\User Data\Devices\Restore\ find first file, error: 3
+[2026-09-29 17:41:06.744] [13532] [info] no device need to reset
+[2026-09-29 18:45:21.661] [14748] [info] 
+[2026-09-29 18:45:21.661] [14748] [info] 
+[2026-09-29 18:45:21.661] [14748] [info] 
+[2026-09-29 18:45:21.661] [14748] [info] ======================================================================================
+[2026-09-29 18:45:21.661] [14748] [info] version: 1.0.7.0
+[2026-09-29 18:45:21.661] [14748] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.821\CommonDLL\RzEngineMon.exe --ppid 11960
+[2026-09-29 18:45:21.661] [14748] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.821\CommonDLL\RzEngineMon.exe
+[2026-09-29 18:45:21.661] [14748] [info] cmdline 1: --ppid
+[2026-09-29 18:45:21.661] [14748] [info] cmdline 2: 11960
+[2026-09-29 18:45:21.661] [14748] [info] target process name RazerAppEngine.exe
+[2026-09-29 18:45:21.661] [14748] [info] main process id: 11960
+[2026-09-29 18:45:21.661] [14748] [info] process monitor =>
+[2026-09-29 19:08:49.404] [14748] [info] CrashMonitor process exit code: 0 
+[2026-09-29 19:08:49.404] [14748] [info] process monitor =><=
+[2026-09-29 19:08:49.404] [14748] [info] exit monitor type: 0
+[2026-09-29 19:09:54.101] [15048] [info] 
+[2026-09-29 19:09:54.101] [15048] [info] 
+[2026-09-29 19:09:54.101] [15048] [info] 
+[2026-09-29 19:09:54.101] [15048] [info] ======================================================================================
+[2026-09-29 19:09:54.101] [15048] [info] version: 1.0.7.0
+[2026-09-29 19:09:54.101] [15048] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.821\CommonDLL\RzEngineMon.exe --ppid 6728
+[2026-09-29 19:09:54.101] [15048] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.821\CommonDLL\RzEngineMon.exe
+[2026-09-29 19:09:54.101] [15048] [info] cmdline 1: --ppid
+[2026-09-29 19:09:54.101] [15048] [info] cmdline 2: 6728
+[2026-09-29 19:09:54.101] [15048] [info] target process name RazerAppEngine.exe
+[2026-09-29 19:09:54.101] [15048] [info] main process id: 6728
+[2026-09-29 19:09:54.101] [15048] [info] process monitor =>
+[2026-09-29 20:38:27.068] [15048] [info] CrashMonitor process exit code: 0 
+[2026-09-29 20:38:27.068] [15048] [info] process monitor =><=
+[2026-09-29 20:38:27.068] [15048] [info] exit monitor type: 0
+[2026-09-29 20:42:45.944] [15684] [info] 
+[2026-09-29 20:42:45.944] [15684] [info] 
+[2026-09-29 20:42:45.944] [15684] [info] 
+[2026-09-29 20:42:45.944] [15684] [info] ======================================================================================
+[2026-09-29 20:42:45.944] [15684] [info] version: 1.0.7.0
+[2026-09-29 20:42:45.944] [15684] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.821\CommonDLL\RzEngineMon.exe --ppid 13912
+[2026-09-29 20:42:45.944] [15684] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.821\CommonDLL\RzEngineMon.exe
+[2026-09-29 20:42:45.944] [15684] [info] cmdline 1: --ppid
+[2026-09-29 20:42:45.945] [15684] [info] cmdline 2: 13912
+[2026-09-29 20:42:45.945] [15684] [info] target process name RazerAppEngine.exe
+[2026-09-29 20:42:45.945] [15684] [info] main process id: 13912
+[2026-09-29 20:42:45.945] [15684] [info] process monitor =>
+[2026-09-29 21:01:27.973] [15684] [info] CrashMonitor process exit code: 0 
+[2026-09-29 21:01:27.973] [15684] [info] process monitor =><=
+[2026-09-29 21:01:27.973] [15684] [info] exit monitor type: 0
+[2026-09-29 21:08:22.493] [15728] [info] 
+[2026-09-29 21:08:22.494] [15728] [info] 
+[2026-09-29 21:08:22.494] [15728] [info] 
+[2026-09-29 21:08:22.494] [15728] [info] ======================================================================================
+[2026-09-29 21:08:22.494] [15728] [info] version: 1.0.7.0
+[2026-09-29 21:08:22.494] [15728] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.821\CommonDLL\RzEngineMon.exe --ppid 13980
+[2026-09-29 21:08:22.494] [15728] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.821\CommonDLL\RzEngineMon.exe
+[2026-09-29 21:08:22.494] [15728] [info] cmdline 1: --ppid
+[2026-09-29 21:08:22.494] [15728] [info] cmdline 2: 13980
+[2026-09-29 21:08:22.494] [15728] [info] target process name RazerAppEngine.exe
+[2026-09-29 21:08:22.494] [15728] [info] main process id: 13980
+[2026-09-29 21:08:22.494] [15728] [info] process monitor =>
+[2026-09-29 22:34:05.451] [15728] [info] CrashMonitor process exit code: 0 
+[2026-09-29 22:34:05.451] [15728] [info] process monitor =><=
+[2026-09-29 22:34:05.452] [15728] [info] exit monitor type: 0
+[2026-09-29 22:42:50.778] [15600] [info] 
+[2026-09-29 22:42:50.778] [15600] [info] 
+[2026-09-29 22:42:50.778] [15600] [info] 
+[2026-09-29 22:42:50.778] [15600] [info] ======================================================================================
+[2026-09-29 22:42:50.778] [15600] [info] version: 1.0.7.0
+[2026-09-29 22:42:50.778] [15600] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.821\CommonDLL\RzEngineMon.exe --ppid 14012
+[2026-09-29 22:42:50.778] [15600] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.821\CommonDLL\RzEngineMon.exe
+[2026-09-29 22:42:50.778] [15600] [info] cmdline 1: --ppid
+[2026-09-29 22:42:50.778] [15600] [info] cmdline 2: 14012
+[2026-09-29 22:42:50.778] [15600] [info] target process name RazerAppEngine.exe
+[2026-09-29 22:42:50.778] [15600] [info] main process id: 14012
+[2026-09-29 22:42:50.778] [15600] [info] process monitor =>
+[2026-09-30 00:41:43.855] [15600] [info] CrashMonitor process exit code: 0 
+[2026-09-30 00:41:43.855] [15600] [info] process monitor =><=
+[2026-09-30 00:41:43.855] [15600] [info] exit monitor type: 0
+[2026-09-30 00:43:02.551] [15284] [info] 
+[2026-09-30 00:43:02.551] [15284] [info] 
+[2026-09-30 00:43:02.551] [15284] [info] 
+[2026-09-30 00:43:02.551] [15284] [info] ======================================================================================
+[2026-09-30 00:43:02.551] [15284] [info] version: 1.0.7.0
+[2026-09-30 00:43:02.551] [15284] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.821\CommonDLL\RzEngineMon.exe --ppid 8596
+[2026-09-30 00:43:02.551] [15284] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.821\CommonDLL\RzEngineMon.exe
+[2026-09-30 00:43:02.551] [15284] [info] cmdline 1: --ppid
+[2026-09-30 00:43:02.551] [15284] [info] cmdline 2: 8596
+[2026-09-30 00:43:02.551] [15284] [info] target process name RazerAppEngine.exe
+[2026-09-30 00:43:02.551] [15284] [info] main process id: 8596
+[2026-09-30 00:43:02.551] [15284] [info] process monitor =>
+[2026-09-30 16:48:21.388] [15284] [info] CrashMonitor process exit code: 0 
+[2026-09-30 16:48:21.388] [15284] [info] process monitor =><=
+[2026-09-30 16:48:21.388] [15284] [info] exit monitor type: 0
+[2026-09-30 17:00:46.105] [15040] [info] 
+[2026-09-30 17:00:46.105] [15040] [info] 
+[2026-09-30 17:00:46.105] [15040] [info] 
+[2026-09-30 17:00:46.105] [15040] [info] ======================================================================================
+[2026-09-30 17:00:46.105] [15040] [info] version: 1.0.7.0
+[2026-09-30 17:00:46.105] [15040] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.821\CommonDLL\RzEngineMon.exe --ppid 13848
+[2026-09-30 17:00:46.105] [15040] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.821\CommonDLL\RzEngineMon.exe
+[2026-09-30 17:00:46.105] [15040] [info] cmdline 1: --ppid
+[2026-09-30 17:00:46.105] [15040] [info] cmdline 2: 13848
+[2026-09-30 17:00:46.105] [15040] [info] target process name RazerAppEngine.exe
+[2026-09-30 17:00:46.105] [15040] [info] main process id: 13848
+[2026-09-30 17:00:46.105] [15040] [info] process monitor =>
+[2026-09-30 20:38:29.800] [15040] [info] CrashMonitor process exit code: 0 
+[2026-09-30 20:38:29.800] [15040] [info] process monitor =><=
+[2026-09-30 20:38:29.800] [15040] [info] exit monitor type: 0
+[2026-09-30 20:39:44.804] [14056] [info] 
+[2026-09-30 20:39:44.804] [14056] [info] 
+[2026-09-30 20:39:44.804] [14056] [info] 
+[2026-09-30 20:39:44.804] [14056] [info] ======================================================================================
+[2026-09-30 20:39:44.804] [14056] [info] version: 1.0.7.0
+[2026-09-30 20:39:44.804] [14056] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.821\CommonDLL\RzEngineMon.exe --ppid 11268
+[2026-09-30 20:39:44.804] [14056] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.821\CommonDLL\RzEngineMon.exe
+[2026-09-30 20:39:44.804] [14056] [info] cmdline 1: --ppid
+[2026-09-30 20:39:44.804] [14056] [info] cmdline 2: 11268
+[2026-09-30 20:39:44.804] [14056] [info] target process name RazerAppEngine.exe
+[2026-09-30 20:39:44.804] [14056] [info] main process id: 11268
+[2026-09-30 20:39:44.804] [14056] [info] process monitor =>
+[2026-09-30 20:42:07.832] [14056] [info] CrashMonitor process exit code: 0 
+[2026-09-30 20:42:07.832] [14056] [info] process monitor =><=
+[2026-09-30 20:42:07.832] [14056] [info] exit monitor type: 0
+[2026-09-30 20:42:14.448] [16468] [info] 
+[2026-09-30 20:42:14.448] [16468] [info] 
+[2026-09-30 20:42:14.448] [16468] [info] 
+[2026-09-30 20:42:14.448] [16468] [info] ======================================================================================
+[2026-09-30 20:42:14.448] [16468] [info] version: 1.0.7.0
+[2026-09-30 20:42:14.448] [16468] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.821\CommonDLL\RzEngineMon.exe --ppid 16424
+[2026-09-30 20:42:14.448] [16468] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.821\CommonDLL\RzEngineMon.exe
+[2026-09-30 20:42:14.448] [16468] [info] cmdline 1: --ppid
+[2026-09-30 20:42:14.448] [16468] [info] cmdline 2: 16424
+[2026-09-30 20:42:14.448] [16468] [info] target process name RazerAppEngine.exe
+[2026-09-30 20:42:14.448] [16468] [info] main process id: 16424
+[2026-09-30 20:42:14.448] [16468] [info] process monitor =>
+[2026-10-01 02:08:21.298] [16468] [info] CrashMonitor process exit code: 0 
+[2026-10-01 02:08:21.298] [16468] [info] process monitor =><=
+[2026-10-01 02:08:21.298] [16468] [info] exit monitor type: 0
+[2026-10-01 02:10:30.450] [12788] [info] 
+[2026-10-01 02:10:30.450] [12788] [info] 
+[2026-10-01 02:10:30.450] [12788] [info] 
+[2026-10-01 02:10:30.450] [12788] [info] ======================================================================================
+[2026-10-01 02:10:30.450] [12788] [info] version: 1.0.7.0
+[2026-10-01 02:10:30.450] [12788] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.821\CommonDLL\RzEngineMon.exe --ppid 12828
+[2026-10-01 02:10:30.450] [12788] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.821\CommonDLL\RzEngineMon.exe
+[2026-10-01 02:10:30.450] [12788] [info] cmdline 1: --ppid
+[2026-10-01 02:10:30.450] [12788] [info] cmdline 2: 12828
+[2026-10-01 02:10:30.450] [12788] [info] target process name RazerAppEngine.exe
+[2026-10-01 02:10:30.450] [12788] [info] main process id: 12828
+[2026-10-01 02:10:30.450] [12788] [info] process monitor =>
+[2026-10-01 02:19:00.624] [12788] [info] CrashMonitor process exit code: 0 
+[2026-10-01 02:19:00.624] [12788] [info] process monitor =><=
+[2026-10-01 02:19:00.624] [12788] [info] exit monitor type: 0
+[2026-10-01 02:22:20.448] [5508] [info] 
+[2026-10-01 02:22:20.448] [5508] [info] 
+[2026-10-01 02:22:20.448] [5508] [info] 
+[2026-10-01 02:22:20.448] [5508] [info] ======================================================================================
+[2026-10-01 02:22:20.448] [5508] [info] version: 1.0.7.0
+[2026-10-01 02:22:20.448] [5508] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.821\CommonDLL\RzEngineMon.exe --ppid 13476
+[2026-10-01 02:22:20.448] [5508] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.821\CommonDLL\RzEngineMon.exe
+[2026-10-01 02:22:20.448] [5508] [info] cmdline 1: --ppid
+[2026-10-01 02:22:20.448] [5508] [info] cmdline 2: 13476
+[2026-10-01 02:22:20.448] [5508] [info] target process name RazerAppEngine.exe
+[2026-10-01 02:22:20.448] [5508] [info] main process id: 13476
+[2026-10-01 02:22:20.448] [5508] [info] process monitor =>
+[2026-10-01 11:13:50.921] [5508] [info] CrashMonitor process exit code: 0 
+[2026-10-01 11:13:50.921] [5508] [info] process monitor =><=
+[2026-10-01 11:13:50.921] [5508] [info] exit monitor type: 0
+[2026-10-01 11:14:51.122] [14292] [info] 
+[2026-10-01 11:14:51.123] [14292] [info] 
+[2026-10-01 11:14:51.123] [14292] [info] 
+[2026-10-01 11:14:51.123] [14292] [info] ======================================================================================
+[2026-10-01 11:14:51.123] [14292] [info] version: 1.0.7.0
+[2026-10-01 11:14:51.123] [14292] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.821\CommonDLL\RzEngineMon.exe --ppid 13028
+[2026-10-01 11:14:51.123] [14292] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.821\CommonDLL\RzEngineMon.exe
+[2026-10-01 11:14:51.123] [14292] [info] cmdline 1: --ppid
+[2026-10-01 11:14:51.123] [14292] [info] cmdline 2: 13028
+[2026-10-01 11:14:51.123] [14292] [info] target process name RazerAppEngine.exe
+[2026-10-01 11:14:51.123] [14292] [info] main process id: 13028
+[2026-10-01 11:14:51.123] [14292] [info] process monitor =>
+[2026-10-01 11:15:58.304] [14292] [info] CrashMonitor process exit code: 0 
+[2026-10-01 11:15:58.304] [14292] [info] process monitor =><=
+[2026-10-01 11:15:58.304] [14292] [info] exit monitor type: 0
+[2026-10-01 11:19:15.041] [13564] [info] 
+[2026-10-01 11:19:15.041] [13564] [info] 
+[2026-10-01 11:19:15.041] [13564] [info] 
+[2026-10-01 11:19:15.041] [13564] [info] ======================================================================================
+[2026-10-01 11:19:15.041] [13564] [info] version: 1.0.7.0
+[2026-10-01 11:19:15.041] [13564] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.821\CommonDLL\RzEngineMon.exe --ppid 5508
+[2026-10-01 11:19:15.041] [13564] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.821\CommonDLL\RzEngineMon.exe
+[2026-10-01 11:19:15.041] [13564] [info] cmdline 1: --ppid
+[2026-10-01 11:19:15.041] [13564] [info] cmdline 2: 5508
+[2026-10-01 11:19:15.041] [13564] [info] target process name RazerAppEngine.exe
+[2026-10-01 11:19:15.041] [13564] [info] main process id: 5508
+[2026-10-01 11:19:15.041] [13564] [info] process monitor =>
+[2026-10-01 18:49:39.139] [13564] [info] CrashMonitor process exit code: 0 
+[2026-10-01 18:49:39.139] [13564] [info] process monitor =><=
+[2026-10-01 18:49:39.139] [13564] [info] exit monitor type: 0
+[2026-10-01 18:54:51.980] [15568] [info] 
+[2026-10-01 18:54:51.980] [15568] [info] 
+[2026-10-01 18:54:51.980] [15568] [info] 
+[2026-10-01 18:54:51.980] [15568] [info] ======================================================================================
+[2026-10-01 18:54:51.980] [15568] [info] version: 1.0.7.0
+[2026-10-01 18:54:51.980] [15568] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.821\CommonDLL\RzEngineMon.exe --ppid 7040
+[2026-10-01 18:54:51.980] [15568] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.821\CommonDLL\RzEngineMon.exe
+[2026-10-01 18:54:51.980] [15568] [info] cmdline 1: --ppid
+[2026-10-01 18:54:51.980] [15568] [info] cmdline 2: 7040
+[2026-10-01 18:54:51.980] [15568] [info] target process name RazerAppEngine.exe
+[2026-10-01 18:54:51.980] [15568] [info] main process id: 7040
+[2026-10-01 18:54:51.980] [15568] [info] process monitor =>
+[2026-10-01 19:09:30.362] [15568] [info] CrashMonitor process exit code: 0 
+[2026-10-01 19:09:30.362] [15568] [info] process monitor =><=
+[2026-10-01 19:09:30.362] [15568] [info] exit monitor type: 0
+[2026-10-02 02:00:44.843] [15108] [info] 
+[2026-10-02 02:00:44.843] [15108] [info] 
+[2026-10-02 02:00:44.843] [15108] [info] 
+[2026-10-02 02:00:44.843] [15108] [info] ======================================================================================
+[2026-10-02 02:00:44.843] [15108] [info] version: 1.0.7.0
+[2026-10-02 02:00:44.843] [15108] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.821\CommonDLL\RzEngineMon.exe --ppid 15248
+[2026-10-02 02:00:44.843] [15108] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.821\CommonDLL\RzEngineMon.exe
+[2026-10-02 02:00:44.843] [15108] [info] cmdline 1: --ppid
+[2026-10-02 02:00:44.843] [15108] [info] cmdline 2: 15248
+[2026-10-02 02:00:44.843] [15108] [info] target process name RazerAppEngine.exe
+[2026-10-02 02:00:44.843] [15108] [info] main process id: 15248
+[2026-10-02 02:00:44.843] [15108] [info] process monitor =>
+[2026-10-03 02:18:02.416] [15108] [info] CrashMonitor process exit code: 0 
+[2026-10-03 02:18:02.416] [15108] [info] process monitor =><=
+[2026-10-03 02:18:02.416] [15108] [info] exit monitor type: 0
+[2026-10-03 08:13:51.818] [14580] [info] 
+[2026-10-03 08:13:51.818] [14580] [info] 
+[2026-10-03 08:13:51.818] [14580] [info] 
+[2026-10-03 08:13:51.818] [14580] [info] ======================================================================================
+[2026-10-03 08:13:51.818] [14580] [info] version: 1.0.7.0
+[2026-10-03 08:13:51.818] [14580] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.821\CommonDLL\RzEngineMon.exe --ppid 14036
+[2026-10-03 08:13:51.818] [14580] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.821\CommonDLL\RzEngineMon.exe
+[2026-10-03 08:13:51.818] [14580] [info] cmdline 1: --ppid
+[2026-10-03 08:13:51.818] [14580] [info] cmdline 2: 14036
+[2026-10-03 08:13:51.818] [14580] [info] target process name RazerAppEngine.exe
+[2026-10-03 08:13:51.818] [14580] [info] main process id: 14036
+[2026-10-03 08:13:51.818] [14580] [info] process monitor =>
+[2026-10-05 08:09:17.196] [14824] [info] 
+[2026-10-05 08:09:17.196] [14824] [info] 
+[2026-10-05 08:09:17.196] [14824] [info] 
+[2026-10-05 08:09:17.196] [14824] [info] ======================================================================================
+[2026-10-05 08:09:17.196] [14824] [info] version: 1.0.7.0
+[2026-10-05 08:09:17.196] [14824] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.827\CommonDLL\RzEngineMon.exe --ppid 3828
+[2026-10-05 08:09:17.196] [14824] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.827\CommonDLL\RzEngineMon.exe
+[2026-10-05 08:09:17.196] [14824] [info] cmdline 1: --ppid
+[2026-10-05 08:09:17.196] [14824] [info] cmdline 2: 3828
+[2026-10-05 08:09:17.196] [14824] [info] target process name RazerAppEngine.exe
+[2026-10-05 08:09:17.196] [14824] [info] main process id: 3828
+[2026-10-05 08:09:17.196] [14824] [info] process monitor =>
+[2026-10-05 15:43:17.711] [14824] [info] CrashMonitor process exit code: 0 
+[2026-10-05 15:43:17.711] [14824] [info] process monitor =><=
+[2026-10-05 15:43:17.711] [14824] [info] exit monitor type: 0
+[2026-10-05 15:53:34.822] [8976] [info] 
+[2026-10-05 15:53:34.822] [8976] [info] 
+[2026-10-05 15:53:34.822] [8976] [info] 
+[2026-10-05 15:53:34.822] [8976] [info] ======================================================================================
+[2026-10-05 15:53:34.822] [8976] [info] version: 1.0.7.0
+[2026-10-05 15:53:34.822] [8976] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.827\CommonDLL\RzEngineMon.exe --ppid 10764
+[2026-10-05 15:53:34.822] [8976] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.827\CommonDLL\RzEngineMon.exe
+[2026-10-05 15:53:34.822] [8976] [info] cmdline 1: --ppid
+[2026-10-05 15:53:34.822] [8976] [info] cmdline 2: 10764
+[2026-10-05 15:53:34.822] [8976] [info] target process name RazerAppEngine.exe
+[2026-10-05 15:53:34.822] [8976] [info] main process id: 10764
+[2026-10-05 15:53:34.822] [8976] [info] process monitor =>
+[2026-10-05 16:50:34.635] [8976] [info] CrashMonitor process exit code: 0 
+[2026-10-05 16:50:34.635] [8976] [info] process monitor =><=
+[2026-10-05 16:50:34.635] [8976] [info] exit monitor type: 0
+[2026-10-05 16:58:22.520] [13828] [info] 
+[2026-10-05 16:58:22.520] [13828] [info] 
+[2026-10-05 16:58:22.520] [13828] [info] 
+[2026-10-05 16:58:22.520] [13828] [info] ======================================================================================
+[2026-10-05 16:58:22.520] [13828] [info] version: 1.0.7.0
+[2026-10-05 16:58:22.520] [13828] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.827\CommonDLL\RzEngineMon.exe --ppid 13184
+[2026-10-05 16:58:22.520] [13828] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.827\CommonDLL\RzEngineMon.exe
+[2026-10-05 16:58:22.520] [13828] [info] cmdline 1: --ppid
+[2026-10-05 16:58:22.520] [13828] [info] cmdline 2: 13184
+[2026-10-05 16:58:22.520] [13828] [info] target process name RazerAppEngine.exe
+[2026-10-05 16:58:22.520] [13828] [info] main process id: 13184
+[2026-10-05 16:58:22.520] [13828] [info] process monitor =>
+[2026-10-05 18:06:26.916] [12396] [info] 
+[2026-10-05 18:06:26.916] [12396] [info] 
+[2026-10-05 18:06:26.916] [12396] [info] 
+[2026-10-05 18:06:26.916] [12396] [info] ======================================================================================
+[2026-10-05 18:06:26.916] [12396] [info] version: 1.0.7.0
+[2026-10-05 18:06:26.916] [12396] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.827\CommonDLL\RzEngineMon.exe --ppid 12268
+[2026-10-05 18:06:26.916] [12396] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.827\CommonDLL\RzEngineMon.exe
+[2026-10-05 18:06:26.916] [12396] [info] cmdline 1: --ppid
+[2026-10-05 18:06:26.916] [12396] [info] cmdline 2: 12268
+[2026-10-05 18:06:26.916] [12396] [info] target process name RazerAppEngine.exe
+[2026-10-05 18:06:26.916] [12396] [info] main process id: 12268
+[2026-10-05 18:06:26.916] [12396] [info] process monitor =>
+[2026-10-05 18:45:42.668] [12396] [info] CrashMonitor process exit code: 0 
+[2026-10-05 18:45:42.668] [12396] [info] process monitor =><=
+[2026-10-05 18:45:42.668] [12396] [info] exit monitor type: 0
+[2026-10-05 18:46:39.594] [13640] [info] 
+[2026-10-05 18:46:39.594] [13640] [info] 
+[2026-10-05 18:46:39.594] [13640] [info] 
+[2026-10-05 18:46:39.594] [13640] [info] ======================================================================================
+[2026-10-05 18:46:39.594] [13640] [info] version: 1.0.7.0
+[2026-10-05 18:46:39.594] [13640] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.827\CommonDLL\RzEngineMon.exe --ppid 12856
+[2026-10-05 18:46:39.595] [13640] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.827\CommonDLL\RzEngineMon.exe
+[2026-10-05 18:46:39.595] [13640] [info] cmdline 1: --ppid
+[2026-10-05 18:46:39.595] [13640] [info] cmdline 2: 12856
+[2026-10-05 18:46:39.595] [13640] [info] target process name RazerAppEngine.exe
+[2026-10-05 18:46:39.595] [13640] [info] main process id: 12856
+[2026-10-05 18:46:39.595] [13640] [info] process monitor =>
+[2026-10-06 04:56:20.608] [13640] [info] CrashMonitor process exit code: 0 
+[2026-10-06 04:56:20.608] [13640] [info] process monitor =><=
+[2026-10-06 04:56:20.608] [13640] [info] exit monitor type: 0
+[2026-10-06 04:56:20.611] [13640] [info] RazerAppEgnine exit normally, begin to wait, left process number: 0
+[2026-10-06 04:56:20.612] [13640] [info] wait end, left process number: 0
+[2026-10-06 05:11:40.675] [13916] [info] 
+[2026-10-06 05:11:40.675] [13916] [info] 
+[2026-10-06 05:11:40.675] [13916] [info] 
+[2026-10-06 05:11:40.675] [13916] [info] ======================================================================================
+[2026-10-06 05:11:40.675] [13916] [info] version: 1.0.7.0
+[2026-10-06 05:11:40.675] [13916] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.827\CommonDLL\RzEngineMon.exe --ppid 12552
+[2026-10-06 05:11:40.675] [13916] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.827\CommonDLL\RzEngineMon.exe
+[2026-10-06 05:11:40.675] [13916] [info] cmdline 1: --ppid
+[2026-10-06 05:11:40.675] [13916] [info] cmdline 2: 12552
+[2026-10-06 05:11:40.675] [13916] [info] target process name RazerAppEngine.exe
+[2026-10-06 05:11:40.675] [13916] [info] main process id: 12552
+[2026-10-06 05:11:40.675] [13916] [info] process monitor =>
+[2026-10-06 06:22:49.051] [13916] [info] CrashMonitor process exit code: 0 
+[2026-10-06 06:22:49.051] [13916] [info] process monitor =><=
+[2026-10-06 06:22:49.051] [13916] [info] exit monitor type: 0
+[2026-10-06 07:39:01.756] [13780] [info] 
+[2026-10-06 07:39:01.756] [13780] [info] 
+[2026-10-06 07:39:01.756] [13780] [info] 
+[2026-10-06 07:39:01.756] [13780] [info] ======================================================================================
+[2026-10-06 07:39:01.756] [13780] [info] version: 1.0.7.0
+[2026-10-06 07:39:01.756] [13780] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.827\CommonDLL\RzEngineMon.exe --ppid 13220
+[2026-10-06 07:39:01.757] [13780] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.827\CommonDLL\RzEngineMon.exe
+[2026-10-06 07:39:01.757] [13780] [info] cmdline 1: --ppid
+[2026-10-06 07:39:01.757] [13780] [info] cmdline 2: 13220
+[2026-10-06 07:39:01.757] [13780] [info] target process name RazerAppEngine.exe
+[2026-10-06 07:39:01.757] [13780] [info] main process id: 13220
+[2026-10-06 07:39:01.757] [13780] [info] process monitor =>
+[2026-10-06 08:26:15.786] [13780] [info] CrashMonitor process exit code: 0 
+[2026-10-06 08:26:15.787] [13780] [info] process monitor =><=
+[2026-10-06 08:26:15.787] [13780] [info] exit monitor type: 0
+[2026-10-06 08:27:28.668] [13756] [info] 
+[2026-10-06 08:27:28.668] [13756] [info] 
+[2026-10-06 08:27:28.668] [13756] [info] 
+[2026-10-06 08:27:28.668] [13756] [info] ======================================================================================
+[2026-10-06 08:27:28.668] [13756] [info] version: 1.0.7.0
+[2026-10-06 08:27:28.668] [13756] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.827\CommonDLL\RzEngineMon.exe --ppid 12928
+[2026-10-06 08:27:28.669] [13756] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.827\CommonDLL\RzEngineMon.exe
+[2026-10-06 08:27:28.669] [13756] [info] cmdline 1: --ppid
+[2026-10-06 08:27:28.669] [13756] [info] cmdline 2: 12928
+[2026-10-06 08:27:28.669] [13756] [info] target process name RazerAppEngine.exe
+[2026-10-06 08:27:28.669] [13756] [info] main process id: 12928
+[2026-10-06 08:27:28.669] [13756] [info] process monitor =>
+[2026-10-06 08:55:39.849] [13756] [info] CrashMonitor process exit code: 0 
+[2026-10-06 08:55:39.849] [13756] [info] process monitor =><=
+[2026-10-06 08:55:39.849] [13756] [info] exit monitor type: 0
+[2026-10-06 08:56:39.194] [13748] [info] 
+[2026-10-06 08:56:39.194] [13748] [info] 
+[2026-10-06 08:56:39.194] [13748] [info] 
+[2026-10-06 08:56:39.194] [13748] [info] ======================================================================================
+[2026-10-06 08:56:39.194] [13748] [info] version: 1.0.7.0
+[2026-10-06 08:56:39.194] [13748] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.827\CommonDLL\RzEngineMon.exe --ppid 12840
+[2026-10-06 08:56:39.194] [13748] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.827\CommonDLL\RzEngineMon.exe
+[2026-10-06 08:56:39.194] [13748] [info] cmdline 1: --ppid
+[2026-10-06 08:56:39.194] [13748] [info] cmdline 2: 12840
+[2026-10-06 08:56:39.194] [13748] [info] target process name RazerAppEngine.exe
+[2026-10-06 08:56:39.194] [13748] [info] main process id: 12840
+[2026-10-06 08:56:39.194] [13748] [info] process monitor =>
+[2026-10-06 08:56:48.101] [13748] [info] CrashMonitor process exit code: 1073807364 
+[2026-10-06 08:56:48.101] [13748] [info] process monitor =><=
+[2026-10-06 08:56:48.101] [13748] [info] exit monitor type: 1
+[2026-10-06 09:07:02.668] [13088] [info] 
+[2026-10-06 09:07:02.668] [13088] [info] 
+[2026-10-06 09:07:02.668] [13088] [info] 
+[2026-10-06 09:07:02.668] [13088] [info] ======================================================================================
+[2026-10-06 09:07:02.668] [13088] [info] version: 1.0.7.0
+[2026-10-06 09:07:02.668] [13088] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.827\CommonDLL\RzEngineMon.exe --ppid 12536
+[2026-10-06 09:07:02.668] [13088] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.827\CommonDLL\RzEngineMon.exe
+[2026-10-06 09:07:02.668] [13088] [info] cmdline 1: --ppid
+[2026-10-06 09:07:02.668] [13088] [info] cmdline 2: 12536
+[2026-10-06 09:07:02.668] [13088] [info] target process name RazerAppEngine.exe
+[2026-10-06 09:07:02.668] [13088] [info] main process id: 12536
+[2026-10-06 09:07:02.668] [13088] [info] process monitor =>
+[2026-10-06 09:16:12.343] [13088] [info] CrashMonitor process exit code: 0 
+[2026-10-06 09:16:12.343] [13088] [info] process monitor =><=
+[2026-10-06 09:16:12.343] [13088] [info] exit monitor type: 0
+[2026-10-06 09:21:58.145] [13592] [info] 
+[2026-10-06 09:21:58.145] [13592] [info] 
+[2026-10-06 09:21:58.145] [13592] [info] 
+[2026-10-06 09:21:58.145] [13592] [info] ======================================================================================
+[2026-10-06 09:21:58.145] [13592] [info] version: 1.0.7.0
+[2026-10-06 09:21:58.145] [13592] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.827\CommonDLL\RzEngineMon.exe --ppid 12840
+[2026-10-06 09:21:58.145] [13592] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.827\CommonDLL\RzEngineMon.exe
+[2026-10-06 09:21:58.145] [13592] [info] cmdline 1: --ppid
+[2026-10-06 09:21:58.145] [13592] [info] cmdline 2: 12840
+[2026-10-06 09:21:58.145] [13592] [info] target process name RazerAppEngine.exe
+[2026-10-06 09:21:58.145] [13592] [info] main process id: 12840
+[2026-10-06 09:21:58.145] [13592] [info] process monitor =>
+[2026-10-06 10:45:19.375] [13592] [info] CrashMonitor process exit code: 0 
+[2026-10-06 10:45:19.375] [13592] [info] process monitor =><=
+[2026-10-06 10:45:19.375] [13592] [info] exit monitor type: 0
+[2026-10-06 11:17:59.275] [13736] [info] 
+[2026-10-06 11:17:59.275] [13736] [info] 
+[2026-10-06 11:17:59.275] [13736] [info] 
+[2026-10-06 11:17:59.275] [13736] [info] ======================================================================================
+[2026-10-06 11:17:59.275] [13736] [info] version: 1.0.7.0
+[2026-10-06 11:17:59.275] [13736] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.827\CommonDLL\RzEngineMon.exe --ppid 12912
+[2026-10-06 11:17:59.275] [13736] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.827\CommonDLL\RzEngineMon.exe
+[2026-10-06 11:17:59.275] [13736] [info] cmdline 1: --ppid
+[2026-10-06 11:17:59.275] [13736] [info] cmdline 2: 12912
+[2026-10-06 11:17:59.276] [13736] [info] target process name RazerAppEngine.exe
+[2026-10-06 11:17:59.276] [13736] [info] main process id: 12912
+[2026-10-06 11:17:59.276] [13736] [info] process monitor =>
+[2026-10-06 12:45:02.172] [13736] [info] CrashMonitor process exit code: 0 
+[2026-10-06 12:45:02.172] [13736] [info] process monitor =><=
+[2026-10-06 12:45:02.172] [13736] [info] exit monitor type: 0
+[2026-10-06 12:47:49.458] [13756] [info] 
+[2026-10-06 12:47:49.458] [13756] [info] 
+[2026-10-06 12:47:49.458] [13756] [info] 
+[2026-10-06 12:47:49.458] [13756] [info] ======================================================================================
+[2026-10-06 12:47:49.458] [13756] [info] version: 1.0.7.0
+[2026-10-06 12:47:49.458] [13756] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.827\CommonDLL\RzEngineMon.exe --ppid 13084
+[2026-10-06 12:47:49.458] [13756] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.827\CommonDLL\RzEngineMon.exe
+[2026-10-06 12:47:49.458] [13756] [info] cmdline 1: --ppid
+[2026-10-06 12:47:49.458] [13756] [info] cmdline 2: 13084
+[2026-10-06 12:47:49.458] [13756] [info] target process name RazerAppEngine.exe
+[2026-10-06 12:47:49.458] [13756] [info] main process id: 13084
+[2026-10-06 12:47:49.458] [13756] [info] process monitor =>
+[2026-10-07 03:17:38.560] [13756] [info] CrashMonitor process exit code: 1073807364 
+[2026-10-07 03:17:38.560] [13756] [info] process monitor =><=
+[2026-10-07 03:17:38.560] [13756] [info] exit monitor type: 1
+[2026-10-07 03:18:53.644] [13532] [info] 
+[2026-10-07 03:18:53.644] [13532] [info] 
+[2026-10-07 03:18:53.644] [13532] [info] 
+[2026-10-07 03:18:53.644] [13532] [info] ======================================================================================
+[2026-10-07 03:18:53.644] [13532] [info] version: 1.0.7.0
+[2026-10-07 03:18:53.644] [13532] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.827\CommonDLL\RzEngineMon.exe --ppid 12996
+[2026-10-07 03:18:53.644] [13532] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.827\CommonDLL\RzEngineMon.exe
+[2026-10-07 03:18:53.644] [13532] [info] cmdline 1: --ppid
+[2026-10-07 03:18:53.644] [13532] [info] cmdline 2: 12996
+[2026-10-07 03:18:53.644] [13532] [info] target process name RazerAppEngine.exe
+[2026-10-07 03:18:53.644] [13532] [info] main process id: 12996
+[2026-10-07 03:18:53.644] [13532] [info] process monitor =>
+[2026-10-08 12:40:56.467] [13532] [info] CrashMonitor process exit code: 0 
+[2026-10-08 12:40:56.467] [13532] [info] process monitor =><=
+[2026-10-08 12:40:56.467] [13532] [info] exit monitor type: 0
+[2026-10-08 12:42:01.147] [13728] [info] 
+[2026-10-08 12:42:01.147] [13728] [info] 
+[2026-10-08 12:42:01.147] [13728] [info] 
+[2026-10-08 12:42:01.147] [13728] [info] ======================================================================================
+[2026-10-08 12:42:01.147] [13728] [info] version: 1.0.7.0
+[2026-10-08 12:42:01.147] [13728] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.827\CommonDLL\RzEngineMon.exe --ppid 12752
+[2026-10-08 12:42:01.147] [13728] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.827\CommonDLL\RzEngineMon.exe
+[2026-10-08 12:42:01.147] [13728] [info] cmdline 1: --ppid
+[2026-10-08 12:42:01.147] [13728] [info] cmdline 2: 12752
+[2026-10-08 12:42:01.147] [13728] [info] target process name RazerAppEngine.exe
+[2026-10-08 12:42:01.147] [13728] [info] main process id: 12752
+[2026-10-08 12:42:01.147] [13728] [info] process monitor =>
+[2026-10-09 13:51:18.876] [13728] [info] CrashMonitor process exit code: 0 
+[2026-10-09 13:51:18.876] [13728] [info] process monitor =><=
+[2026-10-09 13:51:18.876] [13728] [info] exit monitor type: 0
+[2026-10-09 16:37:08.399] [7936] [info] 
+[2026-10-09 16:37:08.399] [7936] [info] 
+[2026-10-09 16:37:08.399] [7936] [info] 
+[2026-10-09 16:37:08.399] [7936] [info] ======================================================================================
+[2026-10-09 16:37:08.399] [7936] [info] version: 1.0.7.0
+[2026-10-09 16:37:08.399] [7936] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.827\CommonDLL\RzEngineMon.exe --ppid 15392
+[2026-10-09 16:37:08.399] [7936] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.827\CommonDLL\RzEngineMon.exe
+[2026-10-09 16:37:08.399] [7936] [info] cmdline 1: --ppid
+[2026-10-09 16:37:08.399] [7936] [info] cmdline 2: 15392
+[2026-10-09 16:37:08.399] [7936] [info] target process name RazerAppEngine.exe
+[2026-10-09 16:37:08.399] [7936] [info] main process id: 15392
+[2026-10-09 16:37:08.399] [7936] [info] process monitor =>
+[2026-10-09 19:42:50.145] [7936] [info] CrashMonitor process exit code: 0 
+[2026-10-09 19:42:50.145] [7936] [info] process monitor =><=
+[2026-10-09 19:42:50.145] [7936] [info] exit monitor type: 0
+[2026-10-10 08:27:19.218] [13724] [info] 
+[2026-10-10 08:27:19.218] [13724] [info] 
+[2026-10-10 08:27:19.218] [13724] [info] 
+[2026-10-10 08:27:19.218] [13724] [info] ======================================================================================
+[2026-10-10 08:27:19.218] [13724] [info] version: 1.0.7.0
+[2026-10-10 08:27:19.218] [13724] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.827\CommonDLL\RzEngineMon.exe --ppid 13268
+[2026-10-10 08:27:19.218] [13724] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.827\CommonDLL\RzEngineMon.exe
+[2026-10-10 08:27:19.218] [13724] [info] cmdline 1: --ppid
+[2026-10-10 08:27:19.218] [13724] [info] cmdline 2: 13268
+[2026-10-10 08:27:19.218] [13724] [info] target process name RazerAppEngine.exe
+[2026-10-10 08:27:19.218] [13724] [info] main process id: 13268
+[2026-10-10 08:27:19.218] [13724] [info] process monitor =>
+[2026-10-11 01:30:07.064] [13724] [info] CrashMonitor process exit code: 0 
+[2026-10-11 01:30:07.064] [13724] [info] process monitor =><=
+[2026-10-11 01:30:07.064] [13724] [info] exit monitor type: 0
+[2026-10-11 05:59:48.904] [13796] [info] 
+[2026-10-11 05:59:48.904] [13796] [info] 
+[2026-10-11 05:59:48.904] [13796] [info] 
+[2026-10-11 05:59:48.904] [13796] [info] ======================================================================================
+[2026-10-11 05:59:48.904] [13796] [info] version: 1.0.7.0
+[2026-10-11 05:59:48.904] [13796] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.827\CommonDLL\RzEngineMon.exe --ppid 12416
+[2026-10-11 05:59:48.904] [13796] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.827\CommonDLL\RzEngineMon.exe
+[2026-10-11 05:59:48.904] [13796] [info] cmdline 1: --ppid
+[2026-10-11 05:59:48.904] [13796] [info] cmdline 2: 12416
+[2026-10-11 05:59:48.904] [13796] [info] target process name RazerAppEngine.exe
+[2026-10-11 05:59:48.904] [13796] [info] main process id: 12416
+[2026-10-11 05:59:48.904] [13796] [info] process monitor =>
+[2026-10-11 06:03:16.413] [13796] [info] CrashMonitor process exit code: 0 
+[2026-10-11 06:03:16.413] [13796] [info] process monitor =><=
+[2026-10-11 06:03:16.413] [13796] [info] exit monitor type: 0
+[2026-10-11 07:04:15.994] [3644] [info] 
+[2026-10-11 07:04:15.994] [3644] [info] 
+[2026-10-11 07:04:15.994] [3644] [info] 
+[2026-10-11 07:04:15.994] [3644] [info] ======================================================================================
+[2026-10-11 07:04:15.994] [3644] [info] version: 1.0.7.0
+[2026-10-11 07:04:15.994] [3644] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.827\CommonDLL\RzEngineMon.exe --ppid 8864
+[2026-10-11 07:04:15.994] [3644] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.827\CommonDLL\RzEngineMon.exe
+[2026-10-11 07:04:15.994] [3644] [info] cmdline 1: --ppid
+[2026-10-11 07:04:15.994] [3644] [info] cmdline 2: 8864
+[2026-10-11 07:04:15.994] [3644] [info] target process name RazerAppEngine.exe
+[2026-10-11 07:04:15.994] [3644] [info] main process id: 8864
+[2026-10-11 07:04:15.994] [3644] [info] process monitor =>
+[2026-10-11 22:05:41.330] [3644] [info] CrashMonitor process exit code: 0 
+[2026-10-11 22:05:41.330] [3644] [info] process monitor =><=
+[2026-10-11 22:05:41.330] [3644] [info] exit monitor type: 0
+[2026-10-11 22:58:27.284] [17044] [info] 
+[2026-10-11 22:58:27.284] [17044] [info] 
+[2026-10-11 22:58:27.284] [17044] [info] 
+[2026-10-11 22:58:27.284] [17044] [info] ======================================================================================
+[2026-10-11 22:58:27.284] [17044] [info] version: 1.0.7.0
+[2026-10-11 22:58:27.284] [17044] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.827\CommonDLL\RzEngineMon.exe --ppid 6980
+[2026-10-11 22:58:27.284] [17044] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.827\CommonDLL\RzEngineMon.exe
+[2026-10-11 22:58:27.284] [17044] [info] cmdline 1: --ppid
+[2026-10-11 22:58:27.284] [17044] [info] cmdline 2: 6980
+[2026-10-11 22:58:27.284] [17044] [info] target process name RazerAppEngine.exe
+[2026-10-11 22:58:27.284] [17044] [info] main process id: 6980
+[2026-10-11 22:58:27.284] [17044] [info] process monitor =>
+[2026-10-11 23:32:00.318] [17044] [info] CrashMonitor process exit code: 0 
+[2026-10-11 23:32:00.318] [17044] [info] process monitor =><=
+[2026-10-11 23:32:00.318] [17044] [info] exit monitor type: 0
+[2026-10-12 04:17:50.700] [19608] [info] 
+[2026-10-12 04:17:50.700] [19608] [info] 
+[2026-10-12 04:17:50.700] [19608] [info] 
+[2026-10-12 04:17:50.700] [19608] [info] ======================================================================================
+[2026-10-12 04:17:50.700] [19608] [info] version: 1.0.7.0
+[2026-10-12 04:17:50.700] [19608] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.827\CommonDLL\RzEngineMon.exe --ppid 22236
+[2026-10-12 04:17:50.700] [19608] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.827\CommonDLL\RzEngineMon.exe
+[2026-10-12 04:17:50.700] [19608] [info] cmdline 1: --ppid
+[2026-10-12 04:17:50.700] [19608] [info] cmdline 2: 22236
+[2026-10-12 04:17:50.700] [19608] [info] target process name RazerAppEngine.exe
+[2026-10-12 04:17:50.700] [19608] [info] main process id: 22236
+[2026-10-12 04:17:50.700] [19608] [info] process monitor =>
+[2026-10-12 04:44:56.116] [19608] [info] CrashMonitor process exit code: 0 
+[2026-10-12 04:44:56.116] [19608] [info] process monitor =><=
+[2026-10-12 04:44:56.116] [19608] [info] exit monitor type: 0
+[2026-10-12 07:08:01.039] [17064] [info] 
+[2026-10-12 07:08:01.039] [17064] [info] 
+[2026-10-12 07:08:01.039] [17064] [info] 
+[2026-10-12 07:08:01.039] [17064] [info] ======================================================================================
+[2026-10-12 07:08:01.039] [17064] [info] version: 1.0.7.0
+[2026-10-12 07:08:01.039] [17064] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.827\CommonDLL\RzEngineMon.exe --ppid 12688
+[2026-10-12 07:08:01.039] [17064] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.827\CommonDLL\RzEngineMon.exe
+[2026-10-12 07:08:01.039] [17064] [info] cmdline 1: --ppid
+[2026-10-12 07:08:01.039] [17064] [info] cmdline 2: 12688
+[2026-10-12 07:08:01.039] [17064] [info] target process name RazerAppEngine.exe
+[2026-10-12 07:08:01.039] [17064] [info] main process id: 12688
+[2026-10-12 07:08:01.039] [17064] [info] process monitor =>
+[2026-10-14 02:17:02.480] [17064] [info] CrashMonitor process exit code: 0 
+[2026-10-14 02:17:02.480] [17064] [info] process monitor =><=
+[2026-10-14 02:17:02.480] [17064] [info] exit monitor type: 0
+[2026-10-14 06:57:48.269] [16536] [info] 
+[2026-10-14 06:57:48.269] [16536] [info] 
+[2026-10-14 06:57:48.269] [16536] [info] 
+[2026-10-14 06:57:48.269] [16536] [info] ======================================================================================
+[2026-10-14 06:57:48.269] [16536] [info] version: 1.0.7.0
+[2026-10-14 06:57:48.269] [16536] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.827\CommonDLL\RzEngineMon.exe --ppid 1484
+[2026-10-14 06:57:48.269] [16536] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.827\CommonDLL\RzEngineMon.exe
+[2026-10-14 06:57:48.269] [16536] [info] cmdline 1: --ppid
+[2026-10-14 06:57:48.269] [16536] [info] cmdline 2: 1484
+[2026-10-14 06:57:48.269] [16536] [info] target process name RazerAppEngine.exe
+[2026-10-14 06:57:48.269] [16536] [info] main process id: 1484
+[2026-10-14 06:57:48.269] [16536] [info] process monitor =>
+[2026-10-15 01:13:29.691] [16536] [info] CrashMonitor process exit code: 0 
+[2026-10-15 01:13:29.691] [16536] [info] process monitor =><=
+[2026-10-15 01:13:29.691] [16536] [info] exit monitor type: 0
+[2026-10-15 01:13:29.696] [16536] [info] RazerAppEgnine exit normally, begin to wait, left process number: 0
+[2026-10-15 01:13:29.699] [16536] [info] wait end, left process number: 0
+[2026-10-15 01:46:30.485] [8148] [info] 
+[2026-10-15 01:46:30.485] [8148] [info] 
+[2026-10-15 01:46:30.485] [8148] [info] 
+[2026-10-15 01:46:30.485] [8148] [info] ======================================================================================
+[2026-10-15 01:46:30.485] [8148] [info] version: 1.0.7.0
+[2026-10-15 01:46:30.485] [8148] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.827\CommonDLL\RzEngineMon.exe --ppid 10120
+[2026-10-15 01:46:30.485] [8148] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.827\CommonDLL\RzEngineMon.exe
+[2026-10-15 01:46:30.485] [8148] [info] cmdline 1: --ppid
+[2026-10-15 01:46:30.485] [8148] [info] cmdline 2: 10120
+[2026-10-15 01:46:30.485] [8148] [info] target process name RazerAppEngine.exe
+[2026-10-15 01:46:30.485] [8148] [info] main process id: 10120
+[2026-10-15 01:46:30.485] [8148] [info] process monitor =>
+[2026-10-15 11:46:06.663] [8148] [info] CrashMonitor process exit code: 0 
+[2026-10-15 11:46:06.663] [8148] [info] process monitor =><=
+[2026-10-15 11:46:06.664] [8148] [info] exit monitor type: 0
+[2026-10-15 11:56:30.104] [12792] [info] 
+[2026-10-15 11:56:30.104] [12792] [info] 
+[2026-10-15 11:56:30.104] [12792] [info] 
+[2026-10-15 11:56:30.104] [12792] [info] ======================================================================================
+[2026-10-15 11:56:30.104] [12792] [info] version: 1.0.7.0
+[2026-10-15 11:56:30.104] [12792] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.827\CommonDLL\RzEngineMon.exe --ppid 12272
+[2026-10-15 11:56:30.104] [12792] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.827\CommonDLL\RzEngineMon.exe
+[2026-10-15 11:56:30.104] [12792] [info] cmdline 1: --ppid
+[2026-10-15 11:56:30.104] [12792] [info] cmdline 2: 12272
+[2026-10-15 11:56:30.104] [12792] [info] target process name RazerAppEngine.exe
+[2026-10-15 11:56:30.104] [12792] [info] main process id: 12272
+[2026-10-15 11:56:30.105] [12792] [info] process monitor =>
+[2026-10-15 15:12:54.085] [11772] [info] 
+[2026-10-15 15:12:54.085] [11772] [info] 
+[2026-10-15 15:12:54.085] [11772] [info] 
+[2026-10-15 15:12:54.085] [11772] [info] ======================================================================================
+[2026-10-15 15:12:54.085] [11772] [info] version: 1.0.7.0
+[2026-10-15 15:12:54.085] [11772] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.827\CommonDLL\RzEngineMon.exe --ppid 11312
+[2026-10-15 15:12:54.085] [11772] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.827\CommonDLL\RzEngineMon.exe
+[2026-10-15 15:12:54.085] [11772] [info] cmdline 1: --ppid
+[2026-10-15 15:12:54.085] [11772] [info] cmdline 2: 11312
+[2026-10-15 15:12:54.085] [11772] [info] target process name RazerAppEngine.exe
+[2026-10-15 15:12:54.085] [11772] [info] main process id: 11312
+[2026-10-15 15:12:54.085] [11772] [info] process monitor =>
+[2026-10-15 15:33:00.088] [11352] [info] 
+[2026-10-15 15:33:00.088] [11352] [info] 
+[2026-10-15 15:33:00.088] [11352] [info] 
+[2026-10-15 15:33:00.088] [11352] [info] ======================================================================================
+[2026-10-15 15:33:00.088] [11352] [info] version: 1.0.7.0
+[2026-10-15 15:33:00.088] [11352] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.827\CommonDLL\RzEngineMon.exe --ppid 10568
+[2026-10-15 15:33:00.088] [11352] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.827\CommonDLL\RzEngineMon.exe
+[2026-10-15 15:33:00.088] [11352] [info] cmdline 1: --ppid
+[2026-10-15 15:33:00.088] [11352] [info] cmdline 2: 10568
+[2026-10-15 15:33:00.088] [11352] [info] target process name RazerAppEngine.exe
+[2026-10-15 15:33:00.088] [11352] [info] main process id: 10568
+[2026-10-15 15:33:00.088] [11352] [info] process monitor =>
+[2026-10-15 22:42:05.034] [11592] [info] 
+[2026-10-15 22:42:05.035] [11592] [info] 
+[2026-10-15 22:42:05.035] [11592] [info] 
+[2026-10-15 22:42:05.035] [11592] [info] ======================================================================================
+[2026-10-15 22:42:05.035] [11592] [info] version: 1.0.7.0
+[2026-10-15 22:42:05.035] [11592] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.827\CommonDLL\RzEngineMon.exe --ppid 10920
+[2026-10-15 22:42:05.035] [11592] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.827\CommonDLL\RzEngineMon.exe
+[2026-10-15 22:42:05.035] [11592] [info] cmdline 1: --ppid
+[2026-10-15 22:42:05.035] [11592] [info] cmdline 2: 10920
+[2026-10-15 22:42:05.035] [11592] [info] target process name RazerAppEngine.exe
+[2026-10-15 22:42:05.035] [11592] [info] main process id: 10920
+[2026-10-15 22:42:05.035] [11592] [info] process monitor =>
+[2026-10-16 03:51:34.748] [11592] [info] CrashMonitor process exit code: 0 
+[2026-10-16 03:51:34.748] [11592] [info] process monitor =><=
+[2026-10-16 03:51:34.748] [11592] [info] exit monitor type: 0
+[2026-10-16 04:05:53.976] [13048] [info] 
+[2026-10-16 04:05:53.976] [13048] [info] 
+[2026-10-16 04:05:53.976] [13048] [info] 
+[2026-10-16 04:05:53.976] [13048] [info] ======================================================================================
+[2026-10-16 04:05:53.976] [13048] [info] version: 1.0.7.0
+[2026-10-16 04:05:53.976] [13048] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.827\CommonDLL\RzEngineMon.exe --ppid 12148
+[2026-10-16 04:05:53.976] [13048] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.827\CommonDLL\RzEngineMon.exe
+[2026-10-16 04:05:53.976] [13048] [info] cmdline 1: --ppid
+[2026-10-16 04:05:53.976] [13048] [info] cmdline 2: 12148
+[2026-10-16 04:05:53.976] [13048] [info] target process name RazerAppEngine.exe
+[2026-10-16 04:05:53.976] [13048] [info] main process id: 12148
+[2026-10-16 04:05:53.976] [13048] [info] process monitor =>
+[2026-10-16 16:59:34.273] [13048] [info] CrashMonitor process exit code: 0 
+[2026-10-16 16:59:34.273] [13048] [info] process monitor =><=
+[2026-10-16 16:59:34.273] [13048] [info] exit monitor type: 0
+[2026-10-16 20:05:54.189] [24540] [info] 
+[2026-10-16 20:05:54.189] [24540] [info] 
+[2026-10-16 20:05:54.189] [24540] [info] 
+[2026-10-16 20:05:54.189] [24540] [info] ======================================================================================
+[2026-10-16 20:05:54.189] [24540] [info] version: 1.0.7.0
+[2026-10-16 20:05:54.189] [24540] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.827\CommonDLL\RzEngineMon.exe --ppid 9100
+[2026-10-16 20:05:54.190] [24540] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.827\CommonDLL\RzEngineMon.exe
+[2026-10-16 20:05:54.190] [24540] [info] cmdline 1: --ppid
+[2026-10-16 20:05:54.190] [24540] [info] cmdline 2: 9100
+[2026-10-16 20:05:54.190] [24540] [info] target process name RazerAppEngine.exe
+[2026-10-16 20:05:54.190] [24540] [info] main process id: 9100
+[2026-10-16 20:05:54.190] [24540] [info] process monitor =>
+[2026-10-17 07:05:59.482] [24540] [info] CrashMonitor process exit code: 0 
+[2026-10-17 07:05:59.482] [24540] [info] process monitor =><=
+[2026-10-17 07:05:59.482] [24540] [info] exit monitor type: 0
+[2026-10-17 14:42:52.403] [19216] [info] 
+[2026-10-17 14:42:52.403] [19216] [info] 
+[2026-10-17 14:42:52.403] [19216] [info] 
+[2026-10-17 14:42:52.403] [19216] [info] ======================================================================================
+[2026-10-17 14:42:52.403] [19216] [info] version: 1.0.7.0
+[2026-10-17 14:42:52.403] [19216] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.827\CommonDLL\RzEngineMon.exe --ppid 19448
+[2026-10-17 14:42:52.403] [19216] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.827\CommonDLL\RzEngineMon.exe
+[2026-10-17 14:42:52.403] [19216] [info] cmdline 1: --ppid
+[2026-10-17 14:42:52.403] [19216] [info] cmdline 2: 19448
+[2026-10-17 14:42:52.403] [19216] [info] target process name RazerAppEngine.exe
+[2026-10-17 14:42:52.403] [19216] [info] main process id: 19448
+[2026-10-17 14:42:52.403] [19216] [info] process monitor =>
+[2026-10-17 23:38:45.845] [19216] [info] CrashMonitor process exit code: 0 
+[2026-10-17 23:38:45.845] [19216] [info] process monitor =><=
+[2026-10-17 23:38:45.845] [19216] [info] exit monitor type: 0
+[2026-10-18 05:30:05.978] [3964] [info] 
+[2026-10-18 05:30:05.978] [3964] [info] 
+[2026-10-18 05:30:05.978] [3964] [info] 
+[2026-10-18 05:30:05.978] [3964] [info] ======================================================================================
+[2026-10-18 05:30:05.978] [3964] [info] version: 1.0.7.0
+[2026-10-18 05:30:05.978] [3964] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.827\CommonDLL\RzEngineMon.exe --ppid 14008
+[2026-10-18 05:30:05.978] [3964] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.827\CommonDLL\RzEngineMon.exe
+[2026-10-18 05:30:05.978] [3964] [info] cmdline 1: --ppid
+[2026-10-18 05:30:05.978] [3964] [info] cmdline 2: 14008
+[2026-10-18 05:30:05.978] [3964] [info] target process name RazerAppEngine.exe
+[2026-10-18 05:30:05.978] [3964] [info] main process id: 14008
+[2026-10-18 05:30:05.978] [3964] [info] process monitor =>
+[2026-10-18 05:41:47.633] [3964] [info] CrashMonitor process exit code: 0 
+[2026-10-18 05:41:47.633] [3964] [info] process monitor =><=
+[2026-10-18 05:41:47.633] [3964] [info] exit monitor type: 0
+[2026-10-18 09:29:11.679] [19996] [info] 
+[2026-10-18 09:29:11.679] [19996] [info] 
+[2026-10-18 09:29:11.679] [19996] [info] 
+[2026-10-18 09:29:11.679] [19996] [info] ======================================================================================
+[2026-10-18 09:29:11.679] [19996] [info] version: 1.0.7.0
+[2026-10-18 09:29:11.679] [19996] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.827\CommonDLL\RzEngineMon.exe --ppid 22084
+[2026-10-18 09:29:11.679] [19996] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.827\CommonDLL\RzEngineMon.exe
+[2026-10-18 09:29:11.679] [19996] [info] cmdline 1: --ppid
+[2026-10-18 09:29:11.679] [19996] [info] cmdline 2: 22084
+[2026-10-18 09:29:11.679] [19996] [info] target process name RazerAppEngine.exe
+[2026-10-18 09:29:11.679] [19996] [info] main process id: 22084
+[2026-10-18 09:29:11.679] [19996] [info] process monitor =>
+[2026-10-19 09:22:37.169] [19996] [info] CrashMonitor process exit code: 0 
+[2026-10-19 09:22:37.169] [19996] [info] process monitor =><=
+[2026-10-19 09:22:37.169] [19996] [info] exit monitor type: 0
+[2026-10-19 09:23:51.565] [13616] [info] 
+[2026-10-19 09:23:51.566] [13616] [info] 
+[2026-10-19 09:23:51.566] [13616] [info] 
+[2026-10-19 09:23:51.566] [13616] [info] ======================================================================================
+[2026-10-19 09:23:51.566] [13616] [info] version: 1.0.7.0
+[2026-10-19 09:23:51.566] [13616] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.827\CommonDLL\RzEngineMon.exe --ppid 12828
+[2026-10-19 09:23:51.566] [13616] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.827\CommonDLL\RzEngineMon.exe
+[2026-10-19 09:23:51.566] [13616] [info] cmdline 1: --ppid
+[2026-10-19 09:23:51.566] [13616] [info] cmdline 2: 12828
+[2026-10-19 09:23:51.566] [13616] [info] target process name RazerAppEngine.exe
+[2026-10-19 09:23:51.566] [13616] [info] main process id: 12828
+[2026-10-19 09:23:51.566] [13616] [info] process monitor =>
+[2026-10-21 13:10:22.571] [13616] [info] CrashMonitor process exit code: 0 
+[2026-10-21 13:10:22.571] [13616] [info] process monitor =><=
+[2026-10-21 13:10:22.571] [13616] [info] exit monitor type: 0
+[2026-10-21 17:10:13.056] [19980] [info] 
+[2026-10-21 17:10:13.056] [19980] [info] 
+[2026-10-21 17:10:13.056] [19980] [info] 
+[2026-10-21 17:10:13.056] [19980] [info] ======================================================================================
+[2026-10-21 17:10:13.056] [19980] [info] version: 1.0.7.0
+[2026-10-21 17:10:13.056] [19980] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.827\CommonDLL\RzEngineMon.exe --ppid 6276
+[2026-10-21 17:10:13.056] [19980] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.827\CommonDLL\RzEngineMon.exe
+[2026-10-21 17:10:13.056] [19980] [info] cmdline 1: --ppid
+[2026-10-21 17:10:13.056] [19980] [info] cmdline 2: 6276
+[2026-10-21 17:10:13.056] [19980] [info] target process name RazerAppEngine.exe
+[2026-10-21 17:10:13.056] [19980] [info] main process id: 6276
+[2026-10-21 17:10:13.056] [19980] [info] process monitor =>
+[2026-10-21 18:27:42.648] [19980] [info] CrashMonitor process exit code: 0 
+[2026-10-21 18:27:42.648] [19980] [info] process monitor =><=
+[2026-10-21 18:27:42.648] [19980] [info] exit monitor type: 0
+[2026-10-21 18:28:51.525] [26772] [info] 
+[2026-10-21 18:28:51.525] [26772] [info] 
+[2026-10-21 18:28:51.525] [26772] [info] 
+[2026-10-21 18:28:51.525] [26772] [info] ======================================================================================
+[2026-10-21 18:28:51.525] [26772] [info] version: 1.0.7.0
+[2026-10-21 18:28:51.525] [26772] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.827\CommonDLL\RzEngineMon.exe --ppid 12956
+[2026-10-21 18:28:51.525] [26772] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.827\CommonDLL\RzEngineMon.exe
+[2026-10-21 18:28:51.525] [26772] [info] cmdline 1: --ppid
+[2026-10-21 18:28:51.525] [26772] [info] cmdline 2: 12956
+[2026-10-21 18:28:51.526] [26772] [info] target process name RazerAppEngine.exe
+[2026-10-21 18:28:51.526] [26772] [info] main process id: 12956
+[2026-10-21 18:28:51.526] [26772] [info] process monitor =>
+[2026-10-21 22:39:29.167] [26772] [info] CrashMonitor process exit code: 0 
+[2026-10-21 22:39:29.167] [26772] [info] process monitor =><=
+[2026-10-21 22:39:29.167] [26772] [info] exit monitor type: 0
+[2026-10-22 03:22:15.362] [17500] [info] 
+[2026-10-22 03:22:15.362] [17500] [info] 
+[2026-10-22 03:22:15.362] [17500] [info] 
+[2026-10-22 03:22:15.362] [17500] [info] ======================================================================================
+[2026-10-22 03:22:15.363] [17500] [info] version: 1.0.7.0
+[2026-10-22 03:22:15.363] [17500] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.827\CommonDLL\RzEngineMon.exe --ppid 10076
+[2026-10-22 03:22:15.363] [17500] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.827\CommonDLL\RzEngineMon.exe
+[2026-10-22 03:22:15.363] [17500] [info] cmdline 1: --ppid
+[2026-10-22 03:22:15.363] [17500] [info] cmdline 2: 10076
+[2026-10-22 03:22:15.363] [17500] [info] target process name RazerAppEngine.exe
+[2026-10-22 03:22:15.363] [17500] [info] main process id: 10076
+[2026-10-22 03:22:15.363] [17500] [info] process monitor =>
+[2026-10-24 14:10:13.404] [11572] [info] 
+[2026-10-24 14:10:13.405] [11572] [info] 
+[2026-10-24 14:10:13.405] [11572] [info] 
+[2026-10-24 14:10:13.405] [11572] [info] ======================================================================================
+[2026-10-24 14:10:13.405] [11572] [info] version: 1.0.7.0
+[2026-10-24 14:10:13.405] [11572] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.827\CommonDLL\RzEngineMon.exe --ppid 8656
+[2026-10-24 14:10:13.405] [11572] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.827\CommonDLL\RzEngineMon.exe
+[2026-10-24 14:10:13.405] [11572] [info] cmdline 1: --ppid
+[2026-10-24 14:10:13.405] [11572] [info] cmdline 2: 8656
+[2026-10-24 14:10:13.405] [11572] [info] target process name RazerAppEngine.exe
+[2026-10-24 14:10:13.405] [11572] [info] main process id: 8656
+[2026-10-24 14:10:13.405] [11572] [info] process monitor =>
+[2026-10-24 23:16:39.225] [12816] [info] 
+[2026-10-24 23:16:39.226] [12816] [info] 
+[2026-10-24 23:16:39.226] [12816] [info] 
+[2026-10-24 23:16:39.226] [12816] [info] ======================================================================================
+[2026-10-24 23:16:39.226] [12816] [info] version: 1.0.7.0
+[2026-10-24 23:16:39.226] [12816] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.827\CommonDLL\RzEngineMon.exe --ppid 4348
+[2026-10-24 23:16:39.226] [12816] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.827\CommonDLL\RzEngineMon.exe
+[2026-10-24 23:16:39.226] [12816] [info] cmdline 1: --ppid
+[2026-10-24 23:16:39.226] [12816] [info] cmdline 2: 4348
+[2026-10-24 23:16:39.226] [12816] [info] target process name RazerAppEngine.exe
+[2026-10-24 23:16:39.226] [12816] [info] main process id: 4348
+[2026-10-24 23:16:39.226] [12816] [info] process monitor =>
+[2026-10-27 07:56:02.405] [12816] [info] CrashMonitor process exit code: 0 
+[2026-10-27 07:56:02.405] [12816] [info] process monitor =><=
+[2026-10-27 07:56:02.405] [12816] [info] exit monitor type: 0
+[2026-10-27 08:22:50.159] [14388] [info] 
+[2026-10-27 08:22:50.160] [14388] [info] 
+[2026-10-27 08:22:50.160] [14388] [info] 
+[2026-10-27 08:22:50.160] [14388] [info] ======================================================================================
+[2026-10-27 08:22:50.160] [14388] [info] version: 1.0.7.0
+[2026-10-27 08:22:50.160] [14388] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.827\CommonDLL\RzEngineMon.exe --ppid 12476
+[2026-10-27 08:22:50.160] [14388] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.827\CommonDLL\RzEngineMon.exe
+[2026-10-27 08:22:50.160] [14388] [info] cmdline 1: --ppid
+[2026-10-27 08:22:50.160] [14388] [info] cmdline 2: 12476
+[2026-10-27 08:22:50.160] [14388] [info] target process name RazerAppEngine.exe
+[2026-10-27 08:22:50.160] [14388] [info] main process id: 12476
+[2026-10-27 08:22:50.160] [14388] [info] process monitor =>
+[2026-10-27 23:15:47.095] [14388] [info] CrashMonitor process exit code: 0 
+[2026-10-27 23:15:47.095] [14388] [info] process monitor =><=
+[2026-10-27 23:15:47.095] [14388] [info] exit monitor type: 0
+[2026-10-28 04:55:42.595] [4368] [info] 
+[2026-10-28 04:55:42.595] [4368] [info] 
+[2026-10-28 04:55:42.595] [4368] [info] 
+[2026-10-28 04:55:42.595] [4368] [info] ======================================================================================
+[2026-10-28 04:55:42.595] [4368] [info] version: 1.0.7.0
+[2026-10-28 04:55:42.595] [4368] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.827\CommonDLL\RzEngineMon.exe --ppid 9820
+[2026-10-28 04:55:42.595] [4368] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.827\CommonDLL\RzEngineMon.exe
+[2026-10-28 04:55:42.595] [4368] [info] cmdline 1: --ppid
+[2026-10-28 04:55:42.595] [4368] [info] cmdline 2: 9820
+[2026-10-28 04:55:42.595] [4368] [info] target process name RazerAppEngine.exe
+[2026-10-28 04:55:42.595] [4368] [info] main process id: 9820
+[2026-10-28 04:55:42.595] [4368] [info] process monitor =>
+[2026-10-28 23:23:10.716] [4368] [info] CrashMonitor process exit code: 0 
+[2026-10-28 23:23:10.716] [4368] [info] process monitor =><=
+[2026-10-28 23:23:10.716] [4368] [info] exit monitor type: 0
+[2026-10-29 02:23:02.879] [14300] [info] 
+[2026-10-29 02:23:02.879] [14300] [info] 
+[2026-10-29 02:23:02.879] [14300] [info] 
+[2026-10-29 02:23:02.879] [14300] [info] ======================================================================================
+[2026-10-29 02:23:02.879] [14300] [info] version: 1.0.7.0
+[2026-10-29 02:23:02.879] [14300] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.827\CommonDLL\RzEngineMon.exe --ppid 11908
+[2026-10-29 02:23:02.879] [14300] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.827\CommonDLL\RzEngineMon.exe
+[2026-10-29 02:23:02.879] [14300] [info] cmdline 1: --ppid
+[2026-10-29 02:23:02.879] [14300] [info] cmdline 2: 11908
+[2026-10-29 02:23:02.879] [14300] [info] target process name RazerAppEngine.exe
+[2026-10-29 02:23:02.879] [14300] [info] main process id: 11908
+[2026-10-29 02:23:02.879] [14300] [info] process monitor =>
+[2026-10-29 07:32:17.758] [16532] [info] 
+[2026-10-29 07:32:17.758] [16532] [info] 
+[2026-10-29 07:32:17.758] [16532] [info] 
+[2026-10-29 07:32:17.758] [16532] [info] ======================================================================================
+[2026-10-29 07:32:17.759] [16532] [info] version: 1.0.10.0
+[2026-10-29 07:32:17.759] [16532] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe --ppid 11212
+[2026-10-29 07:32:17.759] [16532] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe
+[2026-10-29 07:32:17.759] [16532] [info] cmdline 1: --ppid
+[2026-10-29 07:32:17.759] [16532] [info] cmdline 2: 11212
+[2026-10-29 07:32:17.759] [16532] [info] target process name RazerAppEngine.exe
+[2026-10-29 07:32:17.759] [16532] [info] main process id: 11212
+[2026-10-29 07:32:17.759] [16532] [info] process monitor =>
+[2026-10-29 22:25:24.381] [16532] [info] CrashMonitor process exit code: 1073807364 
+[2026-10-29 22:25:24.381] [16532] [info] process monitor =><=
+[2026-10-29 22:25:24.381] [16532] [info] exit monitor type: 1
+[2026-10-30 07:51:42.057] [12372] [info] 
+[2026-10-30 07:51:42.057] [12372] [info] 
+[2026-10-30 07:51:42.057] [12372] [info] 
+[2026-10-30 07:51:42.057] [12372] [info] ======================================================================================
+[2026-10-30 07:51:42.057] [12372] [info] version: 1.0.10.0
+[2026-10-30 07:51:42.057] [12372] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe --ppid 11884
+[2026-10-30 07:51:42.057] [12372] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe
+[2026-10-30 07:51:42.057] [12372] [info] cmdline 1: --ppid
+[2026-10-30 07:51:42.057] [12372] [info] cmdline 2: 11884
+[2026-10-30 07:51:42.057] [12372] [info] target process name RazerAppEngine.exe
+[2026-10-30 07:51:42.057] [12372] [info] main process id: 11884
+[2026-10-30 07:51:42.057] [12372] [info] process monitor =>
+[2026-10-30 23:26:40.821] [12372] [info] CrashMonitor process exit code: 0 
+[2026-10-30 23:26:40.821] [12372] [info] process monitor =><=
+[2026-10-30 23:26:40.821] [12372] [info] exit monitor type: 0
+[2026-10-31 07:25:42.962] [11248] [info] 
+[2026-10-31 07:25:42.962] [11248] [info] 
+[2026-10-31 07:25:42.962] [11248] [info] 
+[2026-10-31 07:25:42.962] [11248] [info] ======================================================================================
+[2026-10-31 07:25:42.962] [11248] [info] version: 1.0.10.0
+[2026-10-31 07:25:42.962] [11248] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe --ppid 14144
+[2026-10-31 07:25:42.962] [11248] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe
+[2026-10-31 07:25:42.962] [11248] [info] cmdline 1: --ppid
+[2026-10-31 07:25:42.962] [11248] [info] cmdline 2: 14144
+[2026-10-31 07:25:42.962] [11248] [info] target process name RazerAppEngine.exe
+[2026-10-31 07:25:42.962] [11248] [info] main process id: 14144
+[2026-10-31 07:25:42.962] [11248] [info] process monitor =>
+[2026-11-01 01:02:14.536] [11248] [info] CrashMonitor process exit code: 0 
+[2026-11-01 01:02:14.536] [11248] [info] process monitor =><=
+[2026-11-01 01:02:14.536] [11248] [info] exit monitor type: 0
+[2026-11-01 04:36:51.504] [10384] [info] 
+[2026-11-01 04:36:51.504] [10384] [info] 
+[2026-11-01 04:36:51.504] [10384] [info] 
+[2026-11-01 04:36:51.504] [10384] [info] ======================================================================================
+[2026-11-01 04:36:51.504] [10384] [info] version: 1.0.10.0
+[2026-11-01 04:36:51.504] [10384] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe --ppid 16844
+[2026-11-01 04:36:51.505] [10384] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe
+[2026-11-01 04:36:51.505] [10384] [info] cmdline 1: --ppid
+[2026-11-01 04:36:51.505] [10384] [info] cmdline 2: 16844
+[2026-11-01 04:36:51.505] [10384] [info] target process name RazerAppEngine.exe
+[2026-11-01 04:36:51.505] [10384] [info] main process id: 16844
+[2026-11-01 04:36:51.505] [10384] [info] process monitor =>
+[2026-11-01 04:41:44.303] [10384] [info] CrashMonitor process exit code: 0 
+[2026-11-01 04:41:44.303] [10384] [info] process monitor =><=
+[2026-11-01 04:41:44.303] [10384] [info] exit monitor type: 0
+[2026-11-01 07:03:17.286] [3016] [info] 
+[2026-11-01 07:03:17.286] [3016] [info] 
+[2026-11-01 07:03:17.286] [3016] [info] 
+[2026-11-01 07:03:17.286] [3016] [info] ======================================================================================
+[2026-11-01 07:03:17.286] [3016] [info] version: 1.0.10.0
+[2026-11-01 07:03:17.286] [3016] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe --ppid 21612
+[2026-11-01 07:03:17.286] [3016] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe
+[2026-11-01 07:03:17.286] [3016] [info] cmdline 1: --ppid
+[2026-11-01 07:03:17.286] [3016] [info] cmdline 2: 21612
+[2026-11-01 07:03:17.286] [3016] [info] target process name RazerAppEngine.exe
+[2026-11-01 07:03:17.286] [3016] [info] main process id: 21612
+[2026-11-01 07:03:17.286] [3016] [info] process monitor =>
+[2026-11-02 20:26:09.881] [3016] [info] CrashMonitor process exit code: 0 
+[2026-11-02 20:26:09.881] [3016] [info] process monitor =><=
+[2026-11-02 20:26:09.881] [3016] [info] exit monitor type: 0
+[2026-11-02 20:30:42.522] [13384] [info] 
+[2026-11-02 20:30:42.522] [13384] [info] 
+[2026-11-02 20:30:42.522] [13384] [info] 
+[2026-11-02 20:30:42.522] [13384] [info] ======================================================================================
+[2026-11-02 20:30:42.522] [13384] [info] version: 1.0.10.0
+[2026-11-02 20:30:42.522] [13384] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe --ppid 12780
+[2026-11-02 20:30:42.523] [13384] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe
+[2026-11-02 20:30:42.523] [13384] [info] cmdline 1: --ppid
+[2026-11-02 20:30:42.523] [13384] [info] cmdline 2: 12780
+[2026-11-02 20:30:42.523] [13384] [info] target process name RazerAppEngine.exe
+[2026-11-02 20:30:42.523] [13384] [info] main process id: 12780
+[2026-11-02 20:30:42.523] [13384] [info] process monitor =>
+[2026-11-03 17:58:56.874] [13384] [info] CrashMonitor process exit code: 0 
+[2026-11-03 17:58:56.874] [13384] [info] process monitor =><=
+[2026-11-03 17:58:56.874] [13384] [info] exit monitor type: 0
+[2026-11-03 20:29:34.424] [34472] [info] 
+[2026-11-03 20:29:34.424] [34472] [info] 
+[2026-11-03 20:29:34.424] [34472] [info] 
+[2026-11-03 20:29:34.424] [34472] [info] ======================================================================================
+[2026-11-03 20:29:34.424] [34472] [info] version: 1.0.10.0
+[2026-11-03 20:29:34.424] [34472] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe --ppid 17932
+[2026-11-03 20:29:34.424] [34472] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe
+[2026-11-03 20:29:34.424] [34472] [info] cmdline 1: --ppid
+[2026-11-03 20:29:34.424] [34472] [info] cmdline 2: 17932
+[2026-11-03 20:29:34.424] [34472] [info] target process name RazerAppEngine.exe
+[2026-11-03 20:29:34.424] [34472] [info] main process id: 17932
+[2026-11-03 20:29:34.424] [34472] [info] process monitor =>
+[2026-11-06 00:48:38.498] [34472] [info] CrashMonitor process exit code: 0 
+[2026-11-06 00:48:38.498] [34472] [info] process monitor =><=
+[2026-11-06 00:48:38.498] [34472] [info] exit monitor type: 0
+[2026-11-06 05:52:02.296] [14600] [info] 
+[2026-11-06 05:52:02.296] [14600] [info] 
+[2026-11-06 05:52:02.296] [14600] [info] 
+[2026-11-06 05:52:02.296] [14600] [info] ======================================================================================
+[2026-11-06 05:52:02.296] [14600] [info] version: 1.0.10.0
+[2026-11-06 05:52:02.296] [14600] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe --ppid 13580
+[2026-11-06 05:52:02.296] [14600] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe
+[2026-11-06 05:52:02.296] [14600] [info] cmdline 1: --ppid
+[2026-11-06 05:52:02.296] [14600] [info] cmdline 2: 13580
+[2026-11-06 05:52:02.296] [14600] [info] target process name RazerAppEngine.exe
+[2026-11-06 05:52:02.296] [14600] [info] main process id: 13580
+[2026-11-06 05:52:02.296] [14600] [info] process monitor =>
+[2026-11-06 23:01:30.158] [12620] [info] 
+[2026-11-06 23:01:30.158] [12620] [info] 
+[2026-11-06 23:01:30.158] [12620] [info] 
+[2026-11-06 23:01:30.158] [12620] [info] ======================================================================================
+[2026-11-06 23:01:30.158] [12620] [info] version: 1.0.10.0
+[2026-11-06 23:01:30.158] [12620] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe --ppid 12668
+[2026-11-06 23:01:30.158] [12620] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe
+[2026-11-06 23:01:30.158] [12620] [info] cmdline 1: --ppid
+[2026-11-06 23:01:30.158] [12620] [info] cmdline 2: 12668
+[2026-11-06 23:01:30.158] [12620] [info] target process name RazerAppEngine.exe
+[2026-11-06 23:01:30.158] [12620] [info] main process id: 12668
+[2026-11-06 23:01:30.158] [12620] [info] process monitor =>
+[2026-11-07 07:12:06.613] [12184] [info] 
+[2026-11-07 07:12:06.613] [12184] [info] 
+[2026-11-07 07:12:06.613] [12184] [info] 
+[2026-11-07 07:12:06.613] [12184] [info] ======================================================================================
+[2026-11-07 07:12:06.613] [12184] [info] version: 1.0.10.0
+[2026-11-07 07:12:06.613] [12184] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe --ppid 7528
+[2026-11-07 07:12:06.614] [12184] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe
+[2026-11-07 07:12:06.614] [12184] [info] cmdline 1: --ppid
+[2026-11-07 07:12:06.614] [12184] [info] cmdline 2: 7528
+[2026-11-07 07:12:06.614] [12184] [info] target process name RazerAppEngine.exe
+[2026-11-07 07:12:06.614] [12184] [info] main process id: 7528
+[2026-11-07 07:12:06.614] [12184] [info] process monitor =>
+[2026-11-08 01:49:25.393] [12184] [info] CrashMonitor process exit code: 0 
+[2026-11-08 01:49:25.393] [12184] [info] process monitor =><=
+[2026-11-08 01:49:25.393] [12184] [info] exit monitor type: 0
+[2026-11-08 05:43:33.612] [8540] [info] 
+[2026-11-08 05:43:33.612] [8540] [info] 
+[2026-11-08 05:43:33.612] [8540] [info] 
+[2026-11-08 05:43:33.612] [8540] [info] ======================================================================================
+[2026-11-08 05:43:33.612] [8540] [info] version: 1.0.10.0
+[2026-11-08 05:43:33.612] [8540] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe --ppid 15988
+[2026-11-08 05:43:33.612] [8540] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe
+[2026-11-08 05:43:33.612] [8540] [info] cmdline 1: --ppid
+[2026-11-08 05:43:33.612] [8540] [info] cmdline 2: 15988
+[2026-11-08 05:43:33.612] [8540] [info] target process name RazerAppEngine.exe
+[2026-11-08 05:43:33.612] [8540] [info] main process id: 15988
+[2026-11-08 05:43:33.612] [8540] [info] process monitor =>
+[2026-11-09 00:55:22.848] [8540] [info] CrashMonitor process exit code: 0 
+[2026-11-09 00:55:22.848] [8540] [info] process monitor =><=
+[2026-11-09 00:55:22.848] [8540] [info] exit monitor type: 0
+[2026-11-09 01:15:50.887] [13900] [info] 
+[2026-11-09 01:15:50.887] [13900] [info] 
+[2026-11-09 01:15:50.887] [13900] [info] 
+[2026-11-09 01:15:50.887] [13900] [info] ======================================================================================
+[2026-11-09 01:15:50.887] [13900] [info] version: 1.0.10.0
+[2026-11-09 01:15:50.887] [13900] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe --ppid 12720
+[2026-11-09 01:15:50.887] [13900] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe
+[2026-11-09 01:15:50.887] [13900] [info] cmdline 1: --ppid
+[2026-11-09 01:15:50.887] [13900] [info] cmdline 2: 12720
+[2026-11-09 01:15:50.887] [13900] [info] target process name RazerAppEngine.exe
+[2026-11-09 01:15:50.888] [13900] [info] main process id: 12720
+[2026-11-09 01:15:50.888] [13900] [info] process monitor =>
+[2026-11-09 06:51:18.863] [12872] [info] 
+[2026-11-09 06:51:18.863] [12872] [info] 
+[2026-11-09 06:51:18.863] [12872] [info] 
+[2026-11-09 06:51:18.863] [12872] [info] ======================================================================================
+[2026-11-09 06:51:18.863] [12872] [info] version: 1.0.10.0
+[2026-11-09 06:51:18.863] [12872] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe --ppid 12184
+[2026-11-09 06:51:18.864] [12872] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe
+[2026-11-09 06:51:18.864] [12872] [info] cmdline 1: --ppid
+[2026-11-09 06:51:18.864] [12872] [info] cmdline 2: 12184
+[2026-11-09 06:51:18.864] [12872] [info] target process name RazerAppEngine.exe
+[2026-11-09 06:51:18.864] [12872] [info] main process id: 12184
+[2026-11-09 06:51:18.864] [12872] [info] process monitor =>
+[2026-11-10 14:13:49.501] [12872] [info] CrashMonitor process exit code: 0 
+[2026-11-10 14:13:49.501] [12872] [info] process monitor =><=
+[2026-11-10 14:13:49.501] [12872] [info] exit monitor type: 0
+[2026-11-10 18:15:44.468] [14260] [info] 
+[2026-11-10 18:15:44.468] [14260] [info] 
+[2026-11-10 18:15:44.468] [14260] [info] 
+[2026-11-10 18:15:44.468] [14260] [info] ======================================================================================
+[2026-11-10 18:15:44.468] [14260] [info] version: 1.0.10.0
+[2026-11-10 18:15:44.468] [14260] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe --ppid 12460
+[2026-11-10 18:15:44.468] [14260] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe
+[2026-11-10 18:15:44.468] [14260] [info] cmdline 1: --ppid
+[2026-11-10 18:15:44.468] [14260] [info] cmdline 2: 12460
+[2026-11-10 18:15:44.468] [14260] [info] target process name RazerAppEngine.exe
+[2026-11-10 18:15:44.469] [14260] [info] main process id: 12460
+[2026-11-10 18:15:44.469] [14260] [info] process monitor =>
+[2026-11-10 22:59:59.546] [12884] [info] 
+[2026-11-10 22:59:59.546] [12884] [info] 
+[2026-11-10 22:59:59.546] [12884] [info] 
+[2026-11-10 22:59:59.546] [12884] [info] ======================================================================================
+[2026-11-10 22:59:59.546] [12884] [info] version: 1.0.10.0
+[2026-11-10 22:59:59.546] [12884] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe --ppid 6160
+[2026-11-10 22:59:59.546] [12884] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe
+[2026-11-10 22:59:59.546] [12884] [info] cmdline 1: --ppid
+[2026-11-10 22:59:59.546] [12884] [info] cmdline 2: 6160
+[2026-11-10 22:59:59.546] [12884] [info] target process name RazerAppEngine.exe
+[2026-11-10 22:59:59.546] [12884] [info] main process id: 6160
+[2026-11-10 22:59:59.546] [12884] [info] process monitor =>
+[2026-11-11 00:15:43.940] [12884] [info] CrashMonitor process exit code: 0 
+[2026-11-11 00:15:43.940] [12884] [info] process monitor =><=
+[2026-11-11 00:15:43.940] [12884] [info] exit monitor type: 0
+[2026-11-11 06:27:01.556] [13580] [info] 
+[2026-11-11 06:27:01.556] [13580] [info] 
+[2026-11-11 06:27:01.556] [13580] [info] 
+[2026-11-11 06:27:01.556] [13580] [info] ======================================================================================
+[2026-11-11 06:27:01.556] [13580] [info] version: 1.0.10.0
+[2026-11-11 06:27:01.556] [13580] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe --ppid 12760
+[2026-11-11 06:27:01.556] [13580] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe
+[2026-11-11 06:27:01.556] [13580] [info] cmdline 1: --ppid
+[2026-11-11 06:27:01.556] [13580] [info] cmdline 2: 12760
+[2026-11-11 06:27:01.556] [13580] [info] target process name RazerAppEngine.exe
+[2026-11-11 06:27:01.556] [13580] [info] main process id: 12760
+[2026-11-11 06:27:01.556] [13580] [info] process monitor =>
+[2026-11-11 23:41:58.781] [13580] [info] CrashMonitor process exit code: 0 
+[2026-11-11 23:41:58.781] [13580] [info] process monitor =><=
+[2026-11-11 23:41:58.781] [13580] [info] exit monitor type: 0
+[2026-11-12 07:42:49.721] [13600] [info] 
+[2026-11-12 07:42:49.721] [13600] [info] 
+[2026-11-12 07:42:49.721] [13600] [info] 
+[2026-11-12 07:42:49.721] [13600] [info] ======================================================================================
+[2026-11-12 07:42:49.721] [13600] [info] version: 1.0.10.0
+[2026-11-12 07:42:49.721] [13600] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe --ppid 12464
+[2026-11-12 07:42:49.721] [13600] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe
+[2026-11-12 07:42:49.721] [13600] [info] cmdline 1: --ppid
+[2026-11-12 07:42:49.721] [13600] [info] cmdline 2: 12464
+[2026-11-12 07:42:49.721] [13600] [info] target process name RazerAppEngine.exe
+[2026-11-12 07:42:49.721] [13600] [info] main process id: 12464
+[2026-11-12 07:42:49.721] [13600] [info] process monitor =>
+[2026-11-13 00:15:43.269] [13600] [info] CrashMonitor process exit code: 0 
+[2026-11-13 00:15:43.269] [13600] [info] process monitor =><=
+[2026-11-13 00:15:43.269] [13600] [info] exit monitor type: 0
+[2026-11-13 01:03:21.576] [12240] [info] 
+[2026-11-13 01:03:21.576] [12240] [info] 
+[2026-11-13 01:03:21.576] [12240] [info] 
+[2026-11-13 01:03:21.576] [12240] [info] ======================================================================================
+[2026-11-13 01:03:21.577] [12240] [info] version: 1.0.10.0
+[2026-11-13 01:03:21.577] [12240] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe --ppid 10552
+[2026-11-13 01:03:21.577] [12240] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe
+[2026-11-13 01:03:21.577] [12240] [info] cmdline 1: --ppid
+[2026-11-13 01:03:21.577] [12240] [info] cmdline 2: 10552
+[2026-11-13 01:03:21.577] [12240] [info] target process name RazerAppEngine.exe
+[2026-11-13 01:03:21.577] [12240] [info] main process id: 10552
+[2026-11-13 01:03:21.577] [12240] [info] process monitor =>
+[2026-11-13 01:30:47.090] [12240] [info] CrashMonitor process exit code: 0 
+[2026-11-13 01:30:47.090] [12240] [info] process monitor =><=
+[2026-11-13 01:30:47.090] [12240] [info] exit monitor type: 0
+[2026-11-13 08:52:31.724] [8160] [info] 
+[2026-11-13 08:52:31.724] [8160] [info] 
+[2026-11-13 08:52:31.724] [8160] [info] 
+[2026-11-13 08:52:31.724] [8160] [info] ======================================================================================
+[2026-11-13 08:52:31.724] [8160] [info] version: 1.0.10.0
+[2026-11-13 08:52:31.724] [8160] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe --ppid 11952
+[2026-11-13 08:52:31.724] [8160] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe
+[2026-11-13 08:52:31.724] [8160] [info] cmdline 1: --ppid
+[2026-11-13 08:52:31.724] [8160] [info] cmdline 2: 11952
+[2026-11-13 08:52:31.725] [8160] [info] target process name RazerAppEngine.exe
+[2026-11-13 08:52:31.725] [8160] [info] main process id: 11952
+[2026-11-13 08:52:31.725] [8160] [info] process monitor =>
+[2026-11-14 02:17:51.536] [8160] [info] CrashMonitor process exit code: 0 
+[2026-11-14 02:17:51.536] [8160] [info] process monitor =><=
+[2026-11-14 02:17:51.536] [8160] [info] exit monitor type: 0
+[2026-11-14 02:20:24.986] [13736] [info] 
+[2026-11-14 02:20:24.986] [13736] [info] 
+[2026-11-14 02:20:24.986] [13736] [info] 
+[2026-11-14 02:20:24.986] [13736] [info] ======================================================================================
+[2026-11-14 02:20:24.986] [13736] [info] version: 1.0.10.0
+[2026-11-14 02:20:24.986] [13736] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe --ppid 12928
+[2026-11-14 02:20:24.986] [13736] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe
+[2026-11-14 02:20:24.986] [13736] [info] cmdline 1: --ppid
+[2026-11-14 02:20:24.986] [13736] [info] cmdline 2: 12928
+[2026-11-14 02:20:24.986] [13736] [info] target process name RazerAppEngine.exe
+[2026-11-14 02:20:24.986] [13736] [info] main process id: 12928
+[2026-11-14 02:20:24.986] [13736] [info] process monitor =>
+[2026-11-16 16:17:57.793] [12308] [info] 
+[2026-11-16 16:17:57.793] [12308] [info] 
+[2026-11-16 16:17:57.793] [12308] [info] 
+[2026-11-16 16:17:57.793] [12308] [info] ======================================================================================
+[2026-11-16 16:17:57.793] [12308] [info] version: 1.0.10.0
+[2026-11-16 16:17:57.793] [12308] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe --ppid 11408
+[2026-11-16 16:17:57.794] [12308] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe
+[2026-11-16 16:17:57.794] [12308] [info] cmdline 1: --ppid
+[2026-11-16 16:17:57.794] [12308] [info] cmdline 2: 11408
+[2026-11-16 16:17:57.794] [12308] [info] target process name RazerAppEngine.exe
+[2026-11-16 16:17:57.794] [12308] [info] main process id: 11408
+[2026-11-16 16:17:57.794] [12308] [info] process monitor =>
+[2026-11-16 16:35:17.795] [12308] [info] CrashMonitor process exit code: 0 
+[2026-11-16 16:35:17.795] [12308] [info] process monitor =><=
+[2026-11-16 16:35:17.795] [12308] [info] exit monitor type: 0
+[2026-11-16 20:01:48.331] [2848] [info] 
+[2026-11-16 20:01:48.331] [2848] [info] 
+[2026-11-16 20:01:48.331] [2848] [info] 
+[2026-11-16 20:01:48.331] [2848] [info] ======================================================================================
+[2026-11-16 20:01:48.331] [2848] [info] version: 1.0.10.0
+[2026-11-16 20:01:48.331] [2848] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe --ppid 12564
+[2026-11-16 20:01:48.331] [2848] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe
+[2026-11-16 20:01:48.331] [2848] [info] cmdline 1: --ppid
+[2026-11-16 20:01:48.331] [2848] [info] cmdline 2: 12564
+[2026-11-16 20:01:48.331] [2848] [info] target process name RazerAppEngine.exe
+[2026-11-16 20:01:48.331] [2848] [info] main process id: 12564
+[2026-11-16 20:01:48.331] [2848] [info] process monitor =>
+[2026-11-16 22:36:42.991] [2848] [info] CrashMonitor process exit code: 0 
+[2026-11-16 22:36:42.991] [2848] [info] process monitor =><=
+[2026-11-16 22:36:42.991] [2848] [info] exit monitor type: 0
+[2026-11-17 01:08:32.654] [8772] [info] 
+[2026-11-17 01:08:32.655] [8772] [info] 
+[2026-11-17 01:08:32.655] [8772] [info] 
+[2026-11-17 01:08:32.655] [8772] [info] ======================================================================================
+[2026-11-17 01:08:32.655] [8772] [info] version: 1.0.10.0
+[2026-11-17 01:08:32.655] [8772] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe --ppid 19536
+[2026-11-17 01:08:32.655] [8772] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe
+[2026-11-17 01:08:32.655] [8772] [info] cmdline 1: --ppid
+[2026-11-17 01:08:32.655] [8772] [info] cmdline 2: 19536
+[2026-11-17 01:08:32.655] [8772] [info] target process name RazerAppEngine.exe
+[2026-11-17 01:08:32.655] [8772] [info] main process id: 19536
+[2026-11-17 01:08:32.655] [8772] [info] process monitor =>
+[2026-11-17 03:47:33.688] [8772] [info] CrashMonitor process exit code: 0 
+[2026-11-17 03:47:33.688] [8772] [info] process monitor =><=
+[2026-11-17 03:47:33.688] [8772] [info] exit monitor type: 0
+[2026-11-17 05:39:18.043] [13396] [info] 
+[2026-11-17 05:39:18.043] [13396] [info] 
+[2026-11-17 05:39:18.043] [13396] [info] 
+[2026-11-17 05:39:18.043] [13396] [info] ======================================================================================
+[2026-11-17 05:39:18.043] [13396] [info] version: 1.0.10.0
+[2026-11-17 05:39:18.043] [13396] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe --ppid 15876
+[2026-11-17 05:39:18.043] [13396] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe
+[2026-11-17 05:39:18.044] [13396] [info] cmdline 1: --ppid
+[2026-11-17 05:39:18.044] [13396] [info] cmdline 2: 15876
+[2026-11-17 05:39:18.044] [13396] [info] target process name RazerAppEngine.exe
+[2026-11-17 05:39:18.044] [13396] [info] main process id: 15876
+[2026-11-17 05:39:18.044] [13396] [info] process monitor =>
+[2026-11-17 23:21:43.705] [13396] [info] CrashMonitor process exit code: 0 
+[2026-11-17 23:21:43.705] [13396] [info] process monitor =><=
+[2026-11-17 23:21:43.705] [13396] [info] exit monitor type: 0
+[2026-11-18 07:06:53.644] [17804] [info] 
+[2026-11-18 07:06:53.644] [17804] [info] 
+[2026-11-18 07:06:53.644] [17804] [info] 
+[2026-11-18 07:06:53.644] [17804] [info] ======================================================================================
+[2026-11-18 07:06:53.644] [17804] [info] version: 1.0.10.0
+[2026-11-18 07:06:53.644] [17804] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe --ppid 19832
+[2026-11-18 07:06:53.645] [17804] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe
+[2026-11-18 07:06:53.645] [17804] [info] cmdline 1: --ppid
+[2026-11-18 07:06:53.645] [17804] [info] cmdline 2: 19832
+[2026-11-18 07:06:53.645] [17804] [info] target process name RazerAppEngine.exe
+[2026-11-18 07:06:53.645] [17804] [info] main process id: 19832
+[2026-11-18 07:06:53.645] [17804] [info] process monitor =>
+[2026-11-19 00:39:38.561] [17804] [info] CrashMonitor process exit code: 0 
+[2026-11-19 00:39:38.561] [17804] [info] process monitor =><=
+[2026-11-19 00:39:38.561] [17804] [info] exit monitor type: 0
+[2026-11-19 05:22:37.469] [11016] [info] 
+[2026-11-19 05:22:37.469] [11016] [info] 
+[2026-11-19 05:22:37.469] [11016] [info] 
+[2026-11-19 05:22:37.469] [11016] [info] ======================================================================================
+[2026-11-19 05:22:37.469] [11016] [info] version: 1.0.10.0
+[2026-11-19 05:22:37.469] [11016] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe --ppid 20152
+[2026-11-19 05:22:37.470] [11016] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe
+[2026-11-19 05:22:37.470] [11016] [info] cmdline 1: --ppid
+[2026-11-19 05:22:37.470] [11016] [info] cmdline 2: 20152
+[2026-11-19 05:22:37.470] [11016] [info] target process name RazerAppEngine.exe
+[2026-11-19 05:22:37.470] [11016] [info] main process id: 20152
+[2026-11-19 05:22:37.470] [11016] [info] process monitor =>
+[2026-11-19 05:39:20.218] [11016] [info] CrashMonitor process exit code: 0 
+[2026-11-19 05:39:20.218] [11016] [info] process monitor =><=
+[2026-11-19 05:39:20.218] [11016] [info] exit monitor type: 0
+[2026-11-19 07:56:16.995] [11428] [info] 
+[2026-11-19 07:56:16.995] [11428] [info] 
+[2026-11-19 07:56:16.995] [11428] [info] 
+[2026-11-19 07:56:16.995] [11428] [info] ======================================================================================
+[2026-11-19 07:56:16.995] [11428] [info] version: 1.0.10.0
+[2026-11-19 07:56:16.995] [11428] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe --ppid 21176
+[2026-11-19 07:56:16.995] [11428] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe
+[2026-11-19 07:56:16.995] [11428] [info] cmdline 1: --ppid
+[2026-11-19 07:56:16.995] [11428] [info] cmdline 2: 21176
+[2026-11-19 07:56:16.996] [11428] [info] target process name RazerAppEngine.exe
+[2026-11-19 07:56:16.996] [11428] [info] main process id: 21176
+[2026-11-19 07:56:16.996] [11428] [info] process monitor =>
+[2026-11-20 00:11:57.776] [11428] [info] CrashMonitor process exit code: 0 
+[2026-11-20 00:11:57.776] [11428] [info] process monitor =><=
+[2026-11-20 00:11:57.776] [11428] [info] exit monitor type: 0
+[2026-11-20 04:07:15.917] [17932] [info] 
+[2026-11-20 04:07:15.917] [17932] [info] 
+[2026-11-20 04:07:15.917] [17932] [info] 
+[2026-11-20 04:07:15.917] [17932] [info] ======================================================================================
+[2026-11-20 04:07:15.918] [17932] [info] version: 1.0.10.0
+[2026-11-20 04:07:15.918] [17932] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe --ppid 4688
+[2026-11-20 04:07:15.918] [17932] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe
+[2026-11-20 04:07:15.918] [17932] [info] cmdline 1: --ppid
+[2026-11-20 04:07:15.918] [17932] [info] cmdline 2: 4688
+[2026-11-20 04:07:15.918] [17932] [info] target process name RazerAppEngine.exe
+[2026-11-20 04:07:15.918] [17932] [info] main process id: 4688
+[2026-11-20 04:07:15.918] [17932] [info] process monitor =>
+[2026-11-20 04:22:53.374] [17932] [info] CrashMonitor process exit code: 0 
+[2026-11-20 04:22:53.374] [17932] [info] process monitor =><=
+[2026-11-20 04:22:53.374] [17932] [info] exit monitor type: 0
+[2026-11-20 04:48:10.182] [15856] [info] 
+[2026-11-20 04:48:10.182] [15856] [info] 
+[2026-11-20 04:48:10.182] [15856] [info] 
+[2026-11-20 04:48:10.182] [15856] [info] ======================================================================================
+[2026-11-20 04:48:10.183] [15856] [info] version: 1.0.10.0
+[2026-11-20 04:48:10.183] [15856] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe --ppid 7024
+[2026-11-20 04:48:10.183] [15856] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe
+[2026-11-20 04:48:10.183] [15856] [info] cmdline 1: --ppid
+[2026-11-20 04:48:10.183] [15856] [info] cmdline 2: 7024
+[2026-11-20 04:48:10.183] [15856] [info] target process name RazerAppEngine.exe
+[2026-11-20 04:48:10.183] [15856] [info] main process id: 7024
+[2026-11-20 04:48:10.183] [15856] [info] process monitor =>
+[2026-11-20 05:15:06.886] [15856] [info] CrashMonitor process exit code: 0 
+[2026-11-20 05:15:06.886] [15856] [info] process monitor =><=
+[2026-11-20 05:15:06.886] [15856] [info] exit monitor type: 0
+[2026-11-20 06:42:23.944] [19264] [info] 
+[2026-11-20 06:42:23.944] [19264] [info] 
+[2026-11-20 06:42:23.944] [19264] [info] 
+[2026-11-20 06:42:23.944] [19264] [info] ======================================================================================
+[2026-11-20 06:42:23.944] [19264] [info] version: 1.0.10.0
+[2026-11-20 06:42:23.944] [19264] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe --ppid 19888
+[2026-11-20 06:42:23.945] [19264] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe
+[2026-11-20 06:42:23.945] [19264] [info] cmdline 1: --ppid
+[2026-11-20 06:42:23.945] [19264] [info] cmdline 2: 19888
+[2026-11-20 06:42:23.945] [19264] [info] target process name RazerAppEngine.exe
+[2026-11-20 06:42:23.945] [19264] [info] main process id: 19888
+[2026-11-20 06:42:23.945] [19264] [info] process monitor =>
+[2026-11-21 16:50:56.015] [19264] [info] CrashMonitor process exit code: 0 
+[2026-11-21 16:50:56.015] [19264] [info] process monitor =><=
+[2026-11-21 16:50:56.015] [19264] [info] exit monitor type: 0
+[2026-11-21 16:53:22.167] [14528] [info] 
+[2026-11-21 16:53:22.167] [14528] [info] 
+[2026-11-21 16:53:22.167] [14528] [info] 
+[2026-11-21 16:53:22.167] [14528] [info] ======================================================================================
+[2026-11-21 16:53:22.167] [14528] [info] version: 1.0.10.0
+[2026-11-21 16:53:22.167] [14528] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe --ppid 14056
+[2026-11-21 16:53:22.167] [14528] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe
+[2026-11-21 16:53:22.167] [14528] [info] cmdline 1: --ppid
+[2026-11-21 16:53:22.167] [14528] [info] cmdline 2: 14056
+[2026-11-21 16:53:22.167] [14528] [info] target process name RazerAppEngine.exe
+[2026-11-21 16:53:22.167] [14528] [info] main process id: 14056
+[2026-11-21 16:53:22.167] [14528] [info] process monitor =>
+[2026-11-22 00:13:06.213] [14528] [info] CrashMonitor process exit code: 0 
+[2026-11-22 00:13:06.213] [14528] [info] process monitor =><=
+[2026-11-22 00:13:06.213] [14528] [info] exit monitor type: 0
+[2026-11-22 00:14:53.597] [13600] [info] 
+[2026-11-22 00:14:53.597] [13600] [info] 
+[2026-11-22 00:14:53.597] [13600] [info] 
+[2026-11-22 00:14:53.597] [13600] [info] ======================================================================================
+[2026-11-22 00:14:53.598] [13600] [info] version: 1.0.10.0
+[2026-11-22 00:14:53.598] [13600] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe --ppid 12648
+[2026-11-22 00:14:53.598] [13600] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe
+[2026-11-22 00:14:53.598] [13600] [info] cmdline 1: --ppid
+[2026-11-22 00:14:53.598] [13600] [info] cmdline 2: 12648
+[2026-11-22 00:14:53.598] [13600] [info] target process name RazerAppEngine.exe
+[2026-11-22 00:14:53.598] [13600] [info] main process id: 12648
+[2026-11-22 00:14:53.598] [13600] [info] process monitor =>
+[2026-11-22 01:39:16.015] [13600] [info] CrashMonitor process exit code: 0 
+[2026-11-22 01:39:16.015] [13600] [info] process monitor =><=
+[2026-11-22 01:39:16.015] [13600] [info] exit monitor type: 0
+[2026-11-22 01:41:39.322] [10892] [info] 
+[2026-11-22 01:41:39.322] [10892] [info] 
+[2026-11-22 01:41:39.322] [10892] [info] 
+[2026-11-22 01:41:39.322] [10892] [info] ======================================================================================
+[2026-11-22 01:41:39.322] [10892] [info] version: 1.0.10.0
+[2026-11-22 01:41:39.322] [10892] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe --ppid 10412
+[2026-11-22 01:41:39.323] [10892] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe
+[2026-11-22 01:41:39.323] [10892] [info] cmdline 1: --ppid
+[2026-11-22 01:41:39.323] [10892] [info] cmdline 2: 10412
+[2026-11-22 01:41:39.323] [10892] [info] target process name RazerAppEngine.exe
+[2026-11-22 01:41:39.323] [10892] [info] main process id: 10412
+[2026-11-22 01:41:39.323] [10892] [info] process monitor =>
+[2026-11-22 04:10:10.755] [10892] [info] CrashMonitor process exit code: 0 
+[2026-11-22 04:10:10.755] [10892] [info] process monitor =><=
+[2026-11-22 04:10:10.755] [10892] [info] exit monitor type: 0
+[2026-11-22 04:33:13.575] [13416] [info] 
+[2026-11-22 04:33:13.576] [13416] [info] 
+[2026-11-22 04:33:13.576] [13416] [info] 
+[2026-11-22 04:33:13.576] [13416] [info] ======================================================================================
+[2026-11-22 04:33:13.576] [13416] [info] version: 1.0.10.0
+[2026-11-22 04:33:13.576] [13416] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe --ppid 12560
+[2026-11-22 04:33:13.576] [13416] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe
+[2026-11-22 04:33:13.576] [13416] [info] cmdline 1: --ppid
+[2026-11-22 04:33:13.576] [13416] [info] cmdline 2: 12560
+[2026-11-22 04:33:13.576] [13416] [info] target process name RazerAppEngine.exe
+[2026-11-22 04:33:13.576] [13416] [info] main process id: 12560
+[2026-11-22 04:33:13.576] [13416] [info] process monitor =>
+[2026-11-22 08:38:18.637] [13416] [info] CrashMonitor process exit code: 1073807364 
+[2026-11-22 08:38:18.637] [13416] [info] process monitor =><=
+[2026-11-22 08:38:18.637] [13416] [info] exit monitor type: 1
+[2026-11-22 08:41:52.944] [11884] [info] 
+[2026-11-22 08:41:52.944] [11884] [info] 
+[2026-11-22 08:41:52.944] [11884] [info] 
+[2026-11-22 08:41:52.944] [11884] [info] ======================================================================================
+[2026-11-22 08:41:52.944] [11884] [info] version: 1.0.10.0
+[2026-11-22 08:41:52.944] [11884] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe --ppid 11132
+[2026-11-22 08:41:52.944] [11884] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe
+[2026-11-22 08:41:52.944] [11884] [info] cmdline 1: --ppid
+[2026-11-22 08:41:52.944] [11884] [info] cmdline 2: 11132
+[2026-11-22 08:41:52.944] [11884] [info] target process name RazerAppEngine.exe
+[2026-11-22 08:41:52.944] [11884] [info] main process id: 11132
+[2026-11-22 08:41:52.944] [11884] [info] process monitor =>
+[2026-11-22 20:09:15.451] [11884] [info] CrashMonitor process exit code: 0 
+[2026-11-22 20:09:15.451] [11884] [info] process monitor =><=
+[2026-11-22 20:09:15.451] [11884] [info] exit monitor type: 0
+[2026-11-23 03:20:36.460] [13104] [info] 
+[2026-11-23 03:20:36.461] [13104] [info] 
+[2026-11-23 03:20:36.461] [13104] [info] 
+[2026-11-23 03:20:36.461] [13104] [info] ======================================================================================
+[2026-11-23 03:20:36.461] [13104] [info] version: 1.0.10.0
+[2026-11-23 03:20:36.461] [13104] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe --ppid 11908
+[2026-11-23 03:20:36.461] [13104] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe
+[2026-11-23 03:20:36.461] [13104] [info] cmdline 1: --ppid
+[2026-11-23 03:20:36.461] [13104] [info] cmdline 2: 11908
+[2026-11-23 03:20:36.461] [13104] [info] target process name RazerAppEngine.exe
+[2026-11-23 03:20:36.461] [13104] [info] main process id: 11908
+[2026-11-23 03:20:36.461] [13104] [info] process monitor =>
+[2026-11-23 19:23:56.611] [13104] [info] CrashMonitor process exit code: 0 
+[2026-11-23 19:23:56.611] [13104] [info] process monitor =><=
+[2026-11-23 19:23:56.611] [13104] [info] exit monitor type: 0
+[2026-11-23 19:27:34.380] [12484] [info] 
+[2026-11-23 19:27:34.380] [12484] [info] 
+[2026-11-23 19:27:34.380] [12484] [info] 
+[2026-11-23 19:27:34.380] [12484] [info] ======================================================================================
+[2026-11-23 19:27:34.380] [12484] [info] version: 1.0.10.0
+[2026-11-23 19:27:34.380] [12484] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe --ppid 11348
+[2026-11-23 19:27:34.381] [12484] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe
+[2026-11-23 19:27:34.381] [12484] [info] cmdline 1: --ppid
+[2026-11-23 19:27:34.381] [12484] [info] cmdline 2: 11348
+[2026-11-23 19:27:34.381] [12484] [info] target process name RazerAppEngine.exe
+[2026-11-23 19:27:34.381] [12484] [info] main process id: 11348
+[2026-11-23 19:27:34.381] [12484] [info] process monitor =>
+[2026-11-23 20:28:57.338] [12484] [info] CrashMonitor process exit code: 0 
+[2026-11-23 20:28:57.338] [12484] [info] process monitor =><=
+[2026-11-23 20:28:57.338] [12484] [info] exit monitor type: 0
+[2026-11-23 20:31:05.841] [12780] [info] 
+[2026-11-23 20:31:05.842] [12780] [info] 
+[2026-11-23 20:31:05.842] [12780] [info] 
+[2026-11-23 20:31:05.842] [12780] [info] ======================================================================================
+[2026-11-23 20:31:05.842] [12780] [info] version: 1.0.10.0
+[2026-11-23 20:31:05.842] [12780] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe --ppid 12136
+[2026-11-23 20:31:05.842] [12780] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe
+[2026-11-23 20:31:05.842] [12780] [info] cmdline 1: --ppid
+[2026-11-23 20:31:05.842] [12780] [info] cmdline 2: 12136
+[2026-11-23 20:31:05.842] [12780] [info] target process name RazerAppEngine.exe
+[2026-11-23 20:31:05.842] [12780] [info] main process id: 12136
+[2026-11-23 20:31:05.842] [12780] [info] process monitor =>
+[2026-11-23 21:18:48.417] [12780] [info] CrashMonitor process exit code: 0 
+[2026-11-23 21:18:48.418] [12780] [info] process monitor =><=
+[2026-11-23 21:18:48.418] [12780] [info] exit monitor type: 0
+[2026-11-23 22:27:40.816] [11732] [info] 
+[2026-11-23 22:27:40.816] [11732] [info] 
+[2026-11-23 22:27:40.816] [11732] [info] 
+[2026-11-23 22:27:40.816] [11732] [info] ======================================================================================
+[2026-11-23 22:27:40.816] [11732] [info] version: 1.0.10.0
+[2026-11-23 22:27:40.816] [11732] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe --ppid 18668
+[2026-11-23 22:27:40.816] [11732] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe
+[2026-11-23 22:27:40.816] [11732] [info] cmdline 1: --ppid
+[2026-11-23 22:27:40.816] [11732] [info] cmdline 2: 18668
+[2026-11-23 22:27:40.816] [11732] [info] target process name RazerAppEngine.exe
+[2026-11-23 22:27:40.816] [11732] [info] main process id: 18668
+[2026-11-23 22:27:40.816] [11732] [info] process monitor =>
+[2026-11-24 00:42:59.906] [11732] [info] CrashMonitor process exit code: 0 
+[2026-11-24 00:42:59.906] [11732] [info] process monitor =><=
+[2026-11-24 00:42:59.906] [11732] [info] exit monitor type: 0
+[2026-11-24 01:58:04.960] [12220] [info] 
+[2026-11-24 01:58:04.960] [12220] [info] 
+[2026-11-24 01:58:04.960] [12220] [info] 
+[2026-11-24 01:58:04.961] [12220] [info] ======================================================================================
+[2026-11-24 01:58:04.961] [12220] [info] version: 1.0.10.0
+[2026-11-24 01:58:04.961] [12220] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe --ppid 3624
+[2026-11-24 01:58:04.961] [12220] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe
+[2026-11-24 01:58:04.961] [12220] [info] cmdline 1: --ppid
+[2026-11-24 01:58:04.961] [12220] [info] cmdline 2: 3624
+[2026-11-24 01:58:04.961] [12220] [info] target process name RazerAppEngine.exe
+[2026-11-24 01:58:04.961] [12220] [info] main process id: 3624
+[2026-11-24 01:58:04.961] [12220] [info] process monitor =>
+[2026-11-24 02:14:13.435] [12220] [info] CrashMonitor process exit code: 0 
+[2026-11-24 02:14:13.435] [12220] [info] process monitor =><=
+[2026-11-24 02:14:13.435] [12220] [info] exit monitor type: 0
+[2026-11-24 07:00:01.077] [11644] [info] 
+[2026-11-24 07:00:01.077] [11644] [info] 
+[2026-11-24 07:00:01.077] [11644] [info] 
+[2026-11-24 07:00:01.077] [11644] [info] ======================================================================================
+[2026-11-24 07:00:01.077] [11644] [info] version: 1.0.10.0
+[2026-11-24 07:00:01.077] [11644] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe --ppid 11028
+[2026-11-24 07:00:01.077] [11644] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe
+[2026-11-24 07:00:01.077] [11644] [info] cmdline 1: --ppid
+[2026-11-24 07:00:01.077] [11644] [info] cmdline 2: 11028
+[2026-11-24 07:00:01.077] [11644] [info] target process name RazerAppEngine.exe
+[2026-11-24 07:00:01.077] [11644] [info] main process id: 11028
+[2026-11-24 07:00:01.077] [11644] [info] process monitor =>
+[2026-11-24 08:55:06.820] [11928] [info] 
+[2026-11-24 08:55:06.820] [11928] [info] 
+[2026-11-24 08:55:06.820] [11928] [info] 
+[2026-11-24 08:55:06.820] [11928] [info] ======================================================================================
+[2026-11-24 08:55:06.820] [11928] [info] version: 1.0.10.0
+[2026-11-24 08:55:06.820] [11928] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe --ppid 11232
+[2026-11-24 08:55:06.820] [11928] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe
+[2026-11-24 08:55:06.820] [11928] [info] cmdline 1: --ppid
+[2026-11-24 08:55:06.820] [11928] [info] cmdline 2: 11232
+[2026-11-24 08:55:06.820] [11928] [info] target process name RazerAppEngine.exe
+[2026-11-24 08:55:06.820] [11928] [info] main process id: 11232
+[2026-11-24 08:55:06.820] [11928] [info] process monitor =>
+[2026-11-25 03:05:01.079] [11928] [info] CrashMonitor process exit code: 0 
+[2026-11-25 03:05:01.079] [11928] [info] process monitor =><=
+[2026-11-25 03:05:01.079] [11928] [info] exit monitor type: 0
+[2026-11-25 07:14:02.245] [17772] [info] 
+[2026-11-25 07:14:02.245] [17772] [info] 
+[2026-11-25 07:14:02.245] [17772] [info] 
+[2026-11-25 07:14:02.245] [17772] [info] ======================================================================================
+[2026-11-25 07:14:02.245] [17772] [info] version: 1.0.10.0
+[2026-11-25 07:14:02.245] [17772] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe --ppid 2332
+[2026-11-25 07:14:02.245] [17772] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe
+[2026-11-25 07:14:02.245] [17772] [info] cmdline 1: --ppid
+[2026-11-25 07:14:02.245] [17772] [info] cmdline 2: 2332
+[2026-11-25 07:14:02.245] [17772] [info] target process name RazerAppEngine.exe
+[2026-11-25 07:14:02.245] [17772] [info] main process id: 2332
+[2026-11-25 07:14:02.246] [17772] [info] process monitor =>
+[2026-11-25 13:53:47.124] [17772] [info] CrashMonitor process exit code: 0 
+[2026-11-25 13:53:47.124] [17772] [info] process monitor =><=
+[2026-11-25 13:53:47.124] [17772] [info] exit monitor type: 0
+[2026-11-25 16:43:17.022] [12412] [info] 
+[2026-11-25 16:43:17.022] [12412] [info] 
+[2026-11-25 16:43:17.022] [12412] [info] 
+[2026-11-25 16:43:17.022] [12412] [info] ======================================================================================
+[2026-11-25 16:43:17.022] [12412] [info] version: 1.0.10.0
+[2026-11-25 16:43:17.022] [12412] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe --ppid 11808
+[2026-11-25 16:43:17.023] [12412] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe
+[2026-11-25 16:43:17.023] [12412] [info] cmdline 1: --ppid
+[2026-11-25 16:43:17.023] [12412] [info] cmdline 2: 11808
+[2026-11-25 16:43:17.023] [12412] [info] target process name RazerAppEngine.exe
+[2026-11-25 16:43:17.023] [12412] [info] main process id: 11808
+[2026-11-25 16:43:17.023] [12412] [info] process monitor =>
+[2026-11-26 03:57:15.942] [12412] [info] CrashMonitor process exit code: 0 
+[2026-11-26 03:57:15.942] [12412] [info] process monitor =><=
+[2026-11-26 03:57:15.942] [12412] [info] exit monitor type: 0
+[2026-11-26 10:40:34.243] [12776] [info] 
+[2026-11-26 10:40:34.244] [12776] [info] 
+[2026-11-26 10:40:34.244] [12776] [info] 
+[2026-11-26 10:40:34.244] [12776] [info] ======================================================================================
+[2026-11-26 10:40:34.244] [12776] [info] version: 1.0.10.0
+[2026-11-26 10:40:34.244] [12776] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe --ppid 12284
+[2026-11-26 10:40:34.244] [12776] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe
+[2026-11-26 10:40:34.244] [12776] [info] cmdline 1: --ppid
+[2026-11-26 10:40:34.244] [12776] [info] cmdline 2: 12284
+[2026-11-26 10:40:34.244] [12776] [info] target process name RazerAppEngine.exe
+[2026-11-26 10:40:34.244] [12776] [info] main process id: 12284
+[2026-11-26 10:40:34.244] [12776] [info] process monitor =>
+[2026-11-26 21:20:53.385] [12776] [info] CrashMonitor process exit code: 0 
+[2026-11-26 21:20:53.385] [12776] [info] process monitor =><=
+[2026-11-26 21:20:53.385] [12776] [info] exit monitor type: 0
+[2026-11-27 06:46:15.664] [12664] [info] 
+[2026-11-27 06:46:15.664] [12664] [info] 
+[2026-11-27 06:46:15.664] [12664] [info] 
+[2026-11-27 06:46:15.664] [12664] [info] ======================================================================================
+[2026-11-27 06:46:15.664] [12664] [info] version: 1.0.10.0
+[2026-11-27 06:46:15.664] [12664] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe --ppid 11596
+[2026-11-27 06:46:15.664] [12664] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe
+[2026-11-27 06:46:15.664] [12664] [info] cmdline 1: --ppid
+[2026-11-27 06:46:15.664] [12664] [info] cmdline 2: 11596
+[2026-11-27 06:46:15.664] [12664] [info] target process name RazerAppEngine.exe
+[2026-11-27 06:46:15.664] [12664] [info] main process id: 11596
+[2026-11-27 06:46:15.664] [12664] [info] process monitor =>
+[2026-11-27 07:18:52.450] [12664] [info] CrashMonitor process exit code: 0 
+[2026-11-27 07:18:52.450] [12664] [info] process monitor =><=
+[2026-11-27 07:18:52.450] [12664] [info] exit monitor type: 0
+[2026-11-27 12:50:16.682] [12608] [info] 
+[2026-11-27 12:50:16.682] [12608] [info] 
+[2026-11-27 12:50:16.682] [12608] [info] 
+[2026-11-27 12:50:16.682] [12608] [info] ======================================================================================
+[2026-11-27 12:50:16.682] [12608] [info] version: 1.0.10.0
+[2026-11-27 12:50:16.682] [12608] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe --ppid 11812
+[2026-11-27 12:50:16.682] [12608] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe
+[2026-11-27 12:50:16.682] [12608] [info] cmdline 1: --ppid
+[2026-11-27 12:50:16.682] [12608] [info] cmdline 2: 11812
+[2026-11-27 12:50:16.682] [12608] [info] target process name RazerAppEngine.exe
+[2026-11-27 12:50:16.682] [12608] [info] main process id: 11812
+[2026-11-27 12:50:16.682] [12608] [info] process monitor =>
+[2026-11-27 13:25:59.578] [12608] [info] CrashMonitor process exit code: 0 
+[2026-11-27 13:25:59.578] [12608] [info] process monitor =><=
+[2026-11-27 13:25:59.578] [12608] [info] exit monitor type: 0
+[2026-11-27 15:49:24.988] [12732] [info] 
+[2026-11-27 15:49:24.988] [12732] [info] 
+[2026-11-27 15:49:24.988] [12732] [info] 
+[2026-11-27 15:49:24.988] [12732] [info] ======================================================================================
+[2026-11-27 15:49:24.988] [12732] [info] version: 1.0.10.0
+[2026-11-27 15:49:24.988] [12732] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe --ppid 11880
+[2026-11-27 15:49:24.988] [12732] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe
+[2026-11-27 15:49:24.988] [12732] [info] cmdline 1: --ppid
+[2026-11-27 15:49:24.988] [12732] [info] cmdline 2: 11880
+[2026-11-27 15:49:24.988] [12732] [info] target process name RazerAppEngine.exe
+[2026-11-27 15:49:24.988] [12732] [info] main process id: 11880
+[2026-11-27 15:49:24.988] [12732] [info] process monitor =>
+[2026-11-27 17:04:16.466] [12732] [info] CrashMonitor process exit code: 0 
+[2026-11-27 17:04:16.466] [12732] [info] process monitor =><=
+[2026-11-27 17:04:16.466] [12732] [info] exit monitor type: 0
+[2026-11-27 17:51:32.523] [12504] [info] 
+[2026-11-27 17:51:32.523] [12504] [info] 
+[2026-11-27 17:51:32.523] [12504] [info] 
+[2026-11-27 17:51:32.523] [12504] [info] ======================================================================================
+[2026-11-27 17:51:32.523] [12504] [info] version: 1.0.10.0
+[2026-11-27 17:51:32.523] [12504] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe --ppid 11904
+[2026-11-27 17:51:32.523] [12504] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe
+[2026-11-27 17:51:32.523] [12504] [info] cmdline 1: --ppid
+[2026-11-27 17:51:32.523] [12504] [info] cmdline 2: 11904
+[2026-11-27 17:51:32.523] [12504] [info] target process name RazerAppEngine.exe
+[2026-11-27 17:51:32.523] [12504] [info] main process id: 11904
+[2026-11-27 17:51:32.523] [12504] [info] process monitor =>
+[2026-11-27 19:11:20.847] [12504] [info] CrashMonitor process exit code: 0 
+[2026-11-27 19:11:20.848] [12504] [info] process monitor =><=
+[2026-11-27 19:11:20.848] [12504] [info] exit monitor type: 0
+[2026-11-27 21:24:40.100] [12584] [info] 
+[2026-11-27 21:24:40.100] [12584] [info] 
+[2026-11-27 21:24:40.100] [12584] [info] 
+[2026-11-27 21:24:40.100] [12584] [info] ======================================================================================
+[2026-11-27 21:24:40.100] [12584] [info] version: 1.0.10.0
+[2026-11-27 21:24:40.100] [12584] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe --ppid 12060
+[2026-11-27 21:24:40.100] [12584] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe
+[2026-11-27 21:24:40.100] [12584] [info] cmdline 1: --ppid
+[2026-11-27 21:24:40.101] [12584] [info] cmdline 2: 12060
+[2026-11-27 21:24:40.101] [12584] [info] target process name RazerAppEngine.exe
+[2026-11-27 21:24:40.101] [12584] [info] main process id: 12060
+[2026-11-27 21:24:40.101] [12584] [info] process monitor =>
+[2026-11-27 22:02:52.803] [12584] [info] CrashMonitor process exit code: 0 
+[2026-11-27 22:02:52.803] [12584] [info] process monitor =><=
+[2026-11-27 22:02:52.803] [12584] [info] exit monitor type: 0
+[2026-11-28 10:13:56.751] [12880] [info] 
+[2026-11-28 10:13:56.752] [12880] [info] 
+[2026-11-28 10:13:56.752] [12880] [info] 
+[2026-11-28 10:13:56.752] [12880] [info] ======================================================================================
+[2026-11-28 10:13:56.752] [12880] [info] version: 1.0.10.0
+[2026-11-28 10:13:56.752] [12880] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe --ppid 11624
+[2026-11-28 10:13:56.752] [12880] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe
+[2026-11-28 10:13:56.752] [12880] [info] cmdline 1: --ppid
+[2026-11-28 10:13:56.752] [12880] [info] cmdline 2: 11624
+[2026-11-28 10:13:56.752] [12880] [info] target process name RazerAppEngine.exe
+[2026-11-28 10:13:56.752] [12880] [info] main process id: 11624
+[2026-11-28 10:13:56.752] [12880] [info] process monitor =>
+[2026-11-28 11:03:41.369] [12880] [info] CrashMonitor process exit code: 0 
+[2026-11-28 11:03:41.369] [12880] [info] process monitor =><=
+[2026-11-28 11:03:41.369] [12880] [info] exit monitor type: 0
+[2026-11-28 12:01:17.509] [12652] [info] 
+[2026-11-28 12:01:17.509] [12652] [info] 
+[2026-11-28 12:01:17.509] [12652] [info] 
+[2026-11-28 12:01:17.509] [12652] [info] ======================================================================================
+[2026-11-28 12:01:17.510] [12652] [info] version: 1.0.10.0
+[2026-11-28 12:01:17.510] [12652] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe --ppid 8488
+[2026-11-28 12:01:17.510] [12652] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe
+[2026-11-28 12:01:17.510] [12652] [info] cmdline 1: --ppid
+[2026-11-28 12:01:17.510] [12652] [info] cmdline 2: 8488
+[2026-11-28 12:01:17.510] [12652] [info] target process name RazerAppEngine.exe
+[2026-11-28 12:01:17.510] [12652] [info] main process id: 8488
+[2026-11-28 12:01:17.510] [12652] [info] process monitor =>
+[2026-11-28 12:15:56.771] [12652] [info] CrashMonitor process exit code: 0 
+[2026-11-28 12:15:56.771] [12652] [info] process monitor =><=
+[2026-11-28 12:15:56.771] [12652] [info] exit monitor type: 0
+[2026-11-28 13:31:31.589] [12616] [info] 
+[2026-11-28 13:31:31.589] [12616] [info] 
+[2026-11-28 13:31:31.589] [12616] [info] 
+[2026-11-28 13:31:31.589] [12616] [info] ======================================================================================
+[2026-11-28 13:31:31.589] [12616] [info] version: 1.0.10.0
+[2026-11-28 13:31:31.589] [12616] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe --ppid 12280
+[2026-11-28 13:31:31.589] [12616] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe
+[2026-11-28 13:31:31.589] [12616] [info] cmdline 1: --ppid
+[2026-11-28 13:31:31.589] [12616] [info] cmdline 2: 12280
+[2026-11-28 13:31:31.589] [12616] [info] target process name RazerAppEngine.exe
+[2026-11-28 13:31:31.589] [12616] [info] main process id: 12280
+[2026-11-28 13:31:31.589] [12616] [info] process monitor =>
+[2026-11-28 14:06:07.095] [12616] [info] CrashMonitor process exit code: 0 
+[2026-11-28 14:06:07.095] [12616] [info] process monitor =><=
+[2026-11-28 14:06:07.095] [12616] [info] exit monitor type: 0
+[2026-11-28 15:26:56.116] [12684] [info] 
+[2026-11-28 15:26:56.116] [12684] [info] 
+[2026-11-28 15:26:56.116] [12684] [info] 
+[2026-11-28 15:26:56.116] [12684] [info] ======================================================================================
+[2026-11-28 15:26:56.116] [12684] [info] version: 1.0.10.0
+[2026-11-28 15:26:56.116] [12684] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe --ppid 11952
+[2026-11-28 15:26:56.117] [12684] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe
+[2026-11-28 15:26:56.117] [12684] [info] cmdline 1: --ppid
+[2026-11-28 15:26:56.117] [12684] [info] cmdline 2: 11952
+[2026-11-28 15:26:56.117] [12684] [info] target process name RazerAppEngine.exe
+[2026-11-28 15:26:56.117] [12684] [info] main process id: 11952
+[2026-11-28 15:26:56.117] [12684] [info] process monitor =>
+[2026-11-28 16:31:22.251] [12684] [info] CrashMonitor process exit code: 0 
+[2026-11-28 16:31:22.251] [12684] [info] process monitor =><=
+[2026-11-28 16:31:22.251] [12684] [info] exit monitor type: 0
+[2026-11-28 16:31:22.254] [12684] [info] RazerAppEgnine exit normally, begin to wait, left process number: 1
+[2026-11-28 18:36:12.441] [12040] [info] 
+[2026-11-28 18:36:12.441] [12040] [info] 
+[2026-11-28 18:36:12.442] [12040] [info] 
+[2026-11-28 18:36:12.442] [12040] [info] ======================================================================================
+[2026-11-28 18:36:12.442] [12040] [info] version: 1.0.10.0
+[2026-11-28 18:36:12.442] [12040] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe --ppid 4724
+[2026-11-28 18:36:12.442] [12040] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe
+[2026-11-28 18:36:12.442] [12040] [info] cmdline 1: --ppid
+[2026-11-28 18:36:12.442] [12040] [info] cmdline 2: 4724
+[2026-11-28 18:36:12.442] [12040] [info] target process name RazerAppEngine.exe
+[2026-11-28 18:36:12.442] [12040] [info] main process id: 4724
+[2026-11-28 18:36:12.442] [12040] [info] process monitor =>
+[2026-11-28 19:29:34.828] [12040] [info] CrashMonitor process exit code: 0 
+[2026-11-28 19:29:34.828] [12040] [info] process monitor =><=
+[2026-11-28 19:29:34.828] [12040] [info] exit monitor type: 0
+[2026-11-28 20:27:12.651] [13044] [info] 
+[2026-11-28 20:27:12.652] [13044] [info] 
+[2026-11-28 20:27:12.652] [13044] [info] 
+[2026-11-28 20:27:12.652] [13044] [info] ======================================================================================
+[2026-11-28 20:27:12.652] [13044] [info] version: 1.0.10.0
+[2026-11-28 20:27:12.652] [13044] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe --ppid 11696
+[2026-11-28 20:27:12.652] [13044] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe
+[2026-11-28 20:27:12.652] [13044] [info] cmdline 1: --ppid
+[2026-11-28 20:27:12.652] [13044] [info] cmdline 2: 11696
+[2026-11-28 20:27:12.652] [13044] [info] target process name RazerAppEngine.exe
+[2026-11-28 20:27:12.652] [13044] [info] main process id: 11696
+[2026-11-28 20:27:12.652] [13044] [info] process monitor =>
+[2026-11-28 21:46:12.226] [13044] [info] CrashMonitor process exit code: 0 
+[2026-11-28 21:46:12.226] [13044] [info] process monitor =><=
+[2026-11-28 21:46:12.226] [13044] [info] exit monitor type: 0
+[2026-11-29 08:06:42.037] [12736] [info] 
+[2026-11-29 08:06:42.037] [12736] [info] 
+[2026-11-29 08:06:42.037] [12736] [info] 
+[2026-11-29 08:06:42.037] [12736] [info] ======================================================================================
+[2026-11-29 08:06:42.037] [12736] [info] version: 1.0.10.0
+[2026-11-29 08:06:42.037] [12736] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe --ppid 11868
+[2026-11-29 08:06:42.038] [12736] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe
+[2026-11-29 08:06:42.038] [12736] [info] cmdline 1: --ppid
+[2026-11-29 08:06:42.038] [12736] [info] cmdline 2: 11868
+[2026-11-29 08:06:42.038] [12736] [info] target process name RazerAppEngine.exe
+[2026-11-29 08:06:42.038] [12736] [info] main process id: 11868
+[2026-11-29 08:06:42.038] [12736] [info] process monitor =>
+[2026-11-29 12:01:41.977] [12736] [info] CrashMonitor process exit code: 0 
+[2026-11-29 12:01:41.977] [12736] [info] process monitor =><=
+[2026-11-29 12:01:41.977] [12736] [info] exit monitor type: 0
+[2026-11-29 13:41:28.763] [12776] [info] 
+[2026-11-29 13:41:28.764] [12776] [info] 
+[2026-11-29 13:41:28.764] [12776] [info] 
+[2026-11-29 13:41:28.764] [12776] [info] ======================================================================================
+[2026-11-29 13:41:28.764] [12776] [info] version: 1.0.10.0
+[2026-11-29 13:41:28.764] [12776] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe --ppid 10964
+[2026-11-29 13:41:28.764] [12776] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe
+[2026-11-29 13:41:28.764] [12776] [info] cmdline 1: --ppid
+[2026-11-29 13:41:28.764] [12776] [info] cmdline 2: 10964
+[2026-11-29 13:41:28.764] [12776] [info] target process name RazerAppEngine.exe
+[2026-11-29 13:41:28.764] [12776] [info] main process id: 10964
+[2026-11-29 13:41:28.764] [12776] [info] process monitor =>
+[2026-11-29 21:07:19.985] [12776] [info] CrashMonitor process exit code: 0 
+[2026-11-29 21:07:19.985] [12776] [info] process monitor =><=
+[2026-11-29 21:07:19.985] [12776] [info] exit monitor type: 0
+[2026-11-29 21:07:19.988] [12776] [info] RazerAppEgnine exit normally, begin to wait, left process number: 1
+[2026-11-30 05:30:14.611] [12604] [info] 
+[2026-11-30 05:30:14.611] [12604] [info] 
+[2026-11-30 05:30:14.611] [12604] [info] 
+[2026-11-30 05:30:14.611] [12604] [info] ======================================================================================
+[2026-11-30 05:30:14.611] [12604] [info] version: 1.0.10.0
+[2026-11-30 05:30:14.612] [12604] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe --ppid 12280
+[2026-11-30 05:30:14.612] [12604] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe
+[2026-11-30 05:30:14.612] [12604] [info] cmdline 1: --ppid
+[2026-11-30 05:30:14.612] [12604] [info] cmdline 2: 12280
+[2026-11-30 05:30:14.612] [12604] [info] target process name RazerAppEngine.exe
+[2026-11-30 05:30:14.612] [12604] [info] main process id: 12280
+[2026-11-30 05:30:14.612] [12604] [info] process monitor =>
+[2026-11-30 07:29:44.479] [12604] [info] CrashMonitor process exit code: 0 
+[2026-11-30 07:29:44.479] [12604] [info] process monitor =><=
+[2026-11-30 07:29:44.479] [12604] [info] exit monitor type: 0
+[2026-11-30 10:17:17.805] [12700] [info] 
+[2026-11-30 10:17:17.805] [12700] [info] 
+[2026-11-30 10:17:17.805] [12700] [info] 
+[2026-11-30 10:17:17.805] [12700] [info] ======================================================================================
+[2026-11-30 10:17:17.805] [12700] [info] version: 1.0.10.0
+[2026-11-30 10:17:17.805] [12700] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe --ppid 11560
+[2026-11-30 10:17:17.806] [12700] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe
+[2026-11-30 10:17:17.806] [12700] [info] cmdline 1: --ppid
+[2026-11-30 10:17:17.806] [12700] [info] cmdline 2: 11560
+[2026-11-30 10:17:17.806] [12700] [info] target process name RazerAppEngine.exe
+[2026-11-30 10:17:17.806] [12700] [info] main process id: 11560
+[2026-11-30 10:17:17.806] [12700] [info] process monitor =>
+[2026-11-30 21:29:23.671] [12700] [info] CrashMonitor process exit code: 0 
+[2026-11-30 21:29:23.671] [12700] [info] process monitor =><=
+[2026-11-30 21:29:23.671] [12700] [info] exit monitor type: 0
+[2026-11-30 21:43:44.587] [13380] [info] 
+[2026-11-30 21:43:44.587] [13380] [info] 
+[2026-11-30 21:43:44.587] [13380] [info] 
+[2026-11-30 21:43:44.587] [13380] [info] ======================================================================================
+[2026-11-30 21:43:44.587] [13380] [info] version: 1.0.10.0
+[2026-11-30 21:43:44.587] [13380] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe --ppid 12608
+[2026-11-30 21:43:44.587] [13380] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe
+[2026-11-30 21:43:44.587] [13380] [info] cmdline 1: --ppid
+[2026-11-30 21:43:44.587] [13380] [info] cmdline 2: 12608
+[2026-11-30 21:43:44.587] [13380] [info] target process name RazerAppEngine.exe
+[2026-11-30 21:43:44.587] [13380] [info] main process id: 12608
+[2026-11-30 21:43:44.587] [13380] [info] process monitor =>
+[2026-11-30 21:54:32.108] [13380] [info] CrashMonitor process exit code: 0 
+[2026-11-30 21:54:32.108] [13380] [info] process monitor =><=
+[2026-11-30 21:54:32.108] [13380] [info] exit monitor type: 0
+[2026-12-01 01:25:28.133] [12720] [info] 
+[2026-12-01 01:25:28.133] [12720] [info] 
+[2026-12-01 01:25:28.133] [12720] [info] 
+[2026-12-01 01:25:28.133] [12720] [info] ======================================================================================
+[2026-12-01 01:25:28.133] [12720] [info] version: 1.0.10.0
+[2026-12-01 01:25:28.133] [12720] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe --ppid 11908
+[2026-12-01 01:25:28.134] [12720] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe
+[2026-12-01 01:25:28.134] [12720] [info] cmdline 1: --ppid
+[2026-12-01 01:25:28.134] [12720] [info] cmdline 2: 11908
+[2026-12-01 01:25:28.134] [12720] [info] target process name RazerAppEngine.exe
+[2026-12-01 01:25:28.134] [12720] [info] main process id: 11908
+[2026-12-01 01:25:28.134] [12720] [info] process monitor =>
+[2026-12-01 01:55:52.654] [12720] [info] CrashMonitor process exit code: 0 
+[2026-12-01 01:55:52.654] [12720] [info] process monitor =><=
+[2026-12-01 01:55:52.654] [12720] [info] exit monitor type: 0
+[2026-12-01 06:12:39.116] [12952] [info] 
+[2026-12-01 06:12:39.116] [12952] [info] 
+[2026-12-01 06:12:39.117] [12952] [info] 
+[2026-12-01 06:12:39.117] [12952] [info] ======================================================================================
+[2026-12-01 06:12:39.117] [12952] [info] version: 1.0.10.0
+[2026-12-01 06:12:39.117] [12952] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe --ppid 5756
+[2026-12-01 06:12:39.117] [12952] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe
+[2026-12-01 06:12:39.117] [12952] [info] cmdline 1: --ppid
+[2026-12-01 06:12:39.117] [12952] [info] cmdline 2: 5756
+[2026-12-01 06:12:39.117] [12952] [info] target process name RazerAppEngine.exe
+[2026-12-01 06:12:39.117] [12952] [info] main process id: 5756
+[2026-12-01 06:12:39.117] [12952] [info] process monitor =>
+[2026-12-01 07:03:34.287] [12952] [info] CrashMonitor process exit code: 0 
+[2026-12-01 07:03:34.287] [12952] [info] process monitor =><=
+[2026-12-01 07:03:34.287] [12952] [info] exit monitor type: 0
+[2026-12-01 07:35:47.002] [13088] [info] 
+[2026-12-01 07:35:47.002] [13088] [info] 
+[2026-12-01 07:35:47.002] [13088] [info] 
+[2026-12-01 07:35:47.002] [13088] [info] ======================================================================================
+[2026-12-01 07:35:47.002] [13088] [info] version: 1.0.10.0
+[2026-12-01 07:35:47.002] [13088] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe --ppid 11608
+[2026-12-01 07:35:47.002] [13088] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe
+[2026-12-01 07:35:47.002] [13088] [info] cmdline 1: --ppid
+[2026-12-01 07:35:47.002] [13088] [info] cmdline 2: 11608
+[2026-12-01 07:35:47.002] [13088] [info] target process name RazerAppEngine.exe
+[2026-12-01 07:35:47.002] [13088] [info] main process id: 11608
+[2026-12-01 07:35:47.002] [13088] [info] process monitor =>
+[2026-12-01 12:10:13.329] [11208] [info] 
+[2026-12-01 12:10:13.329] [11208] [info] 
+[2026-12-01 12:10:13.329] [11208] [info] 
+[2026-12-01 12:10:13.329] [11208] [info] ======================================================================================
+[2026-12-01 12:10:13.329] [11208] [info] version: 1.0.10.0
+[2026-12-01 12:10:13.329] [11208] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe --ppid 10456
+[2026-12-01 12:10:13.329] [11208] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe
+[2026-12-01 12:10:13.329] [11208] [info] cmdline 1: --ppid
+[2026-12-01 12:10:13.329] [11208] [info] cmdline 2: 10456
+[2026-12-01 12:10:13.329] [11208] [info] target process name RazerAppEngine.exe
+[2026-12-01 12:10:13.329] [11208] [info] main process id: 10456
+[2026-12-01 12:10:13.329] [11208] [info] process monitor =>
+[2026-12-01 12:19:12.271] [11208] [info] CrashMonitor process exit code: 0 
+[2026-12-01 12:19:12.271] [11208] [info] process monitor =><=
+[2026-12-01 12:19:12.271] [11208] [info] exit monitor type: 0
+[2026-12-01 12:19:12.274] [11208] [info] RazerAppEgnine exit normally, begin to wait, left process number: 0
+[2026-12-01 12:19:12.276] [11208] [info] wait end, left process number: 0
+[2026-12-01 19:56:00.621] [12664] [info] 
+[2026-12-01 19:56:00.621] [12664] [info] 
+[2026-12-01 19:56:00.621] [12664] [info] 
+[2026-12-01 19:56:00.621] [12664] [info] ======================================================================================
+[2026-12-01 19:56:00.621] [12664] [info] version: 1.0.10.0
+[2026-12-01 19:56:00.621] [12664] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe --ppid 11680
+[2026-12-01 19:56:00.622] [12664] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe
+[2026-12-01 19:56:00.622] [12664] [info] cmdline 1: --ppid
+[2026-12-01 19:56:00.622] [12664] [info] cmdline 2: 11680
+[2026-12-01 19:56:00.622] [12664] [info] target process name RazerAppEngine.exe
+[2026-12-01 19:56:00.622] [12664] [info] main process id: 11680
+[2026-12-01 19:56:00.622] [12664] [info] process monitor =>
+[2026-12-01 20:04:42.068] [12376] [info] 
+[2026-12-01 20:04:42.068] [12376] [info] 
+[2026-12-01 20:04:42.068] [12376] [info] 
+[2026-12-01 20:04:42.068] [12376] [info] ======================================================================================
+[2026-12-01 20:04:42.068] [12376] [info] version: 1.0.10.0
+[2026-12-01 20:04:42.068] [12376] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe --ppid 11524
+[2026-12-01 20:04:42.068] [12376] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe
+[2026-12-01 20:04:42.068] [12376] [info] cmdline 1: --ppid
+[2026-12-01 20:04:42.069] [12376] [info] cmdline 2: 11524
+[2026-12-01 20:04:42.069] [12376] [info] target process name RazerAppEngine.exe
+[2026-12-01 20:04:42.069] [12376] [info] main process id: 11524
+[2026-12-01 20:04:42.069] [12376] [info] process monitor =>
+[2026-12-02 08:11:50.636] [12376] [info] CrashMonitor process exit code: 0 
+[2026-12-02 08:11:50.636] [12376] [info] process monitor =><=
+[2026-12-02 08:11:50.636] [12376] [info] exit monitor type: 0
+[2026-12-02 08:32:07.621] [13740] [info] 
+[2026-12-02 08:32:07.621] [13740] [info] 
+[2026-12-02 08:32:07.621] [13740] [info] 
+[2026-12-02 08:32:07.621] [13740] [info] ======================================================================================
+[2026-12-02 08:32:07.622] [13740] [info] version: 1.0.10.0
+[2026-12-02 08:32:07.622] [13740] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe --ppid 12860
+[2026-12-02 08:32:07.622] [13740] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe
+[2026-12-02 08:32:07.622] [13740] [info] cmdline 1: --ppid
+[2026-12-02 08:32:07.622] [13740] [info] cmdline 2: 12860
+[2026-12-02 08:32:07.622] [13740] [info] target process name RazerAppEngine.exe
+[2026-12-02 08:32:07.622] [13740] [info] main process id: 12860
+[2026-12-02 08:32:07.622] [13740] [info] process monitor =>
+[2026-12-02 09:23:01.898] [13740] [info] CrashMonitor process exit code: 0 
+[2026-12-02 09:23:01.898] [13740] [info] process monitor =><=
+[2026-12-02 09:23:01.898] [13740] [info] exit monitor type: 0
+[2026-12-02 09:36:07.643] [12488] [info] 
+[2026-12-02 09:36:07.644] [12488] [info] 
+[2026-12-02 09:36:07.644] [12488] [info] 
+[2026-12-02 09:36:07.644] [12488] [info] ======================================================================================
+[2026-12-02 09:36:07.644] [12488] [info] version: 1.0.10.0
+[2026-12-02 09:36:07.644] [12488] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe --ppid 12180
+[2026-12-02 09:36:07.644] [12488] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe
+[2026-12-02 09:36:07.644] [12488] [info] cmdline 1: --ppid
+[2026-12-02 09:36:07.644] [12488] [info] cmdline 2: 12180
+[2026-12-02 09:36:07.644] [12488] [info] target process name RazerAppEngine.exe
+[2026-12-02 09:36:07.644] [12488] [info] main process id: 12180
+[2026-12-02 09:36:07.644] [12488] [info] process monitor =>
+[2026-12-02 09:37:43.374] [12488] [info] CrashMonitor process exit code: 0 
+[2026-12-02 09:37:43.374] [12488] [info] process monitor =><=
+[2026-12-02 09:37:43.374] [12488] [info] exit monitor type: 0
+[2026-12-02 09:53:44.947] [12984] [info] 
+[2026-12-02 09:53:44.947] [12984] [info] 
+[2026-12-02 09:53:44.947] [12984] [info] 
+[2026-12-02 09:53:44.947] [12984] [info] ======================================================================================
+[2026-12-02 09:53:44.947] [12984] [info] version: 1.0.10.0
+[2026-12-02 09:53:44.947] [12984] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe --ppid 12572
+[2026-12-02 09:53:44.947] [12984] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe
+[2026-12-02 09:53:44.947] [12984] [info] cmdline 1: --ppid
+[2026-12-02 09:53:44.947] [12984] [info] cmdline 2: 12572
+[2026-12-02 09:53:44.947] [12984] [info] target process name RazerAppEngine.exe
+[2026-12-02 09:53:44.947] [12984] [info] main process id: 12572
+[2026-12-02 09:53:44.947] [12984] [info] process monitor =>
+[2026-12-02 10:09:31.061] [12984] [info] CrashMonitor process exit code: 0 
+[2026-12-02 10:09:31.061] [12984] [info] process monitor =><=
+[2026-12-02 10:09:31.061] [12984] [info] exit monitor type: 0
+[2026-12-02 10:22:09.253] [13340] [info] 
+[2026-12-02 10:22:09.253] [13340] [info] 
+[2026-12-02 10:22:09.253] [13340] [info] 
+[2026-12-02 10:22:09.253] [13340] [info] ======================================================================================
+[2026-12-02 10:22:09.253] [13340] [info] version: 1.0.10.0
+[2026-12-02 10:22:09.253] [13340] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe --ppid 12752
+[2026-12-02 10:22:09.253] [13340] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe
+[2026-12-02 10:22:09.253] [13340] [info] cmdline 1: --ppid
+[2026-12-02 10:22:09.253] [13340] [info] cmdline 2: 12752
+[2026-12-02 10:22:09.253] [13340] [info] target process name RazerAppEngine.exe
+[2026-12-02 10:22:09.253] [13340] [info] main process id: 12752
+[2026-12-02 10:22:09.253] [13340] [info] process monitor =>
+[2026-12-02 18:31:08.740] [13340] [info] CrashMonitor process exit code: 0 
+[2026-12-02 18:31:08.740] [13340] [info] process monitor =><=
+[2026-12-02 18:31:08.740] [13340] [info] exit monitor type: 0
+[2026-12-02 18:31:08.746] [13340] [info] RazerAppEgnine exit normally, begin to wait, left process number: 0
+[2026-12-02 18:31:08.749] [13340] [info] wait end, left process number: 0
+[2026-12-02 18:32:00.580] [13368] [info] 
+[2026-12-02 18:32:00.580] [13368] [info] 
+[2026-12-02 18:32:00.580] [13368] [info] 
+[2026-12-02 18:32:00.580] [13368] [info] ======================================================================================
+[2026-12-02 18:32:00.580] [13368] [info] version: 1.0.10.0
+[2026-12-02 18:32:00.580] [13368] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe --ppid 26380
+[2026-12-02 18:32:00.580] [13368] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe
+[2026-12-02 18:32:00.580] [13368] [info] cmdline 1: --ppid
+[2026-12-02 18:32:00.580] [13368] [info] cmdline 2: 26380
+[2026-12-02 18:32:00.580] [13368] [info] target process name RazerAppEngine.exe
+[2026-12-02 18:32:00.580] [13368] [info] main process id: 26380
+[2026-12-02 18:32:00.580] [13368] [info] process monitor =>
+[2026-12-02 18:45:07.325] [13368] [info] CrashMonitor process exit code: 0 
+[2026-12-02 18:45:07.325] [13368] [info] process monitor =><=
+[2026-12-02 18:45:07.325] [13368] [info] exit monitor type: 0
+[2026-12-02 18:45:07.331] [13368] [info] RazerAppEgnine exit normally, begin to wait, left process number: 0
+[2026-12-02 18:45:07.334] [13368] [info] wait end, left process number: 0
+[2026-12-02 18:53:35.590] [25580] [info] 
+[2026-12-02 18:53:35.590] [25580] [info] 
+[2026-12-02 18:53:35.590] [25580] [info] 
+[2026-12-02 18:53:35.590] [25580] [info] ======================================================================================
+[2026-12-02 18:53:35.590] [25580] [info] version: 1.0.10.0
+[2026-12-02 18:53:35.590] [25580] [info] lpCmdLine: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe --ppid 7996
+[2026-12-02 18:53:35.590] [25580] [info] cmdline 0: Files\Razer\RazerAppEngine\app-4.0.896\CommonDLL\RzEngineMon.exe
+[2026-12-02 18:53:35.590] [25580] [info] cmdline 1: --ppid
+[2026-12-02 18:53:35.590] [25580] [info] cmdline 2: 7996
+[2026-12-02 18:53:35.590] [25580] [info] target process name RazerAppEngine.exe
+[2026-12-02 18:53:35.590] [25580] [info] main process id: 7996
+[2026-12-02 18:53:35.590] [25580] [info] process monitor =>
+[2026-12-02 18:54:32.891] [25580] [info] CrashMonitor process exit code: 1 
+[2026-12-02 18:54:32.891] [25580] [info] process monitor =><=
+[2026-12-02 18:54:32.891] [25580] [info] exit monitor type: 1
+[2026-12-02 18:54:32.897] [25580] [error] ListFiles cannot C:\Users\lu\AppData\Local\Razer\RazerAppEngine\User Data\State\Devices\Restore\ find first file, error: 3
+[2026-12-02 18:54:32.897] [25580] [error] ListFiles cannot C:\Users\lu\AppData\Local\Razer\RazerAppEngine\User Data\Devices\Restore\ find first file, error: 3
+[2026-12-02 18:54:32.897] [25580] [info] no device need to reset
